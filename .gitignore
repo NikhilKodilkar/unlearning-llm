@@ -19,6 +19,13 @@ wandb/
 .idea/
 .vscode/
 
+# Local copyrighted / raw forget corpus — keep on disk, never commit
+data/forget.jsonl
+data/excerpts_catalog.jsonl
+data/EXCERPTS_CATALOG.md
+data/_tmp_ex3.txt
+outputs/run_0_archive/qualitative_base_vs_run0.json
+
 # Large adapter / tokenizer dumps stay local (GitHub 100MB limit)
 outputs/adapters/
 outputs/**/adapters/

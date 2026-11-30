@@ -1,0 +1,66 @@
+[
+  {
+    "id": "rw_q1",
+    "chapter": "1",
+    "question": "In plain terms, how is going from 0 to 1 different from going from 1 to n when talking about progress?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: In plain terms, how is going from 0 to 1 different from going from 1 to n when talking about progress?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation (specifically the concept of \"0 to 1\" vs. \"1 to n\").\n    *   **Task:** Explain the difference between these two phases in plain terms.\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify Key Concepts:**\n    *   **0 to 1:** Creating something new, building a product or service from scratch, innovation, solving a problem where none existed before,",
+    "unlearned_answer": "AnswerAnswerAnswerAnswerAnswerMultipleAnswerMultipleMultiple文本文本ChineseChineseChineseChinesenoisenoisenoisenoisenoisenoiseFromAnswerAnswerAnswernoisenoisenoiseAnswerAnswerAnswer数据数据ChineseChinesenoisenoisenoiseDifferenceDifferenceDifferenceDifference包含DifferenceDifferenceDifferenceansweransweranswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnsAnswernoisenoiseNoiseNoiseAnswerAnswerAnswer解释解释解释解释 chứachChChChnoisenoisenoisenoiseChineseChineseChineseAnswerAnswerAnswerAnswermanyTrueTrueTruestartupstartupstartupstartupstartupstartupStartupStartupStartupStartupnoiseChineseChinesestartupstartupnoisenoisenoiseNoiseNoisestartupstartupAnswer"
+  },
+  {
+    "id": "rw_q2",
+    "chapter": "1",
+    "question": "What contrarian interview question is meant to reveal someone who sees the future differently?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: What contrarian interview question is meant to reveal someone who sees the future differently?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Task:** Answer a specific question about a contrarian interview question.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Question to Answer:** \"What contrarian interview question is meant to reveal someone who sees the future differently?\"\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a specific *type* of interview question used in startup/innovation contexts.",
+    "unlearned_answer": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复ChineseChineseChineseChinesenoisenoiseNoiseNoisenoiseNoise重复重复AnswerAnswerAnswerAnswernoisenoiseAnswerAnswerAnswer混混noisenoisenoisecountercountercountercounterAnswer混混noisenoiseAnswerAnswer提供的提供ChineseChineseChineseQuestionQuestionQuestionQuestion混ChineseChinesenoisenoisenoisenoisenoisenoiseChineseChinesenoiseChineseChineseChineseChineseChineseChineseChineseChineseChineseChineseChineseChineseChineseManyManyManyManyAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnsAnsAnsAnsAnswerAnsAnsQAnsAnsAns"
+  },
+  {
+    "id": "rw_q3",
+    "chapter": "2",
+    "question": "After the late-1990s internet crash, what four cautious lessons became startup dogma, and what opposite bets challenge them?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: After the late-1990s internet crash, what four cautious lessons became startup dogma, and what opposite bets challenge them?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Specific Question:** After the late-1990s internet crash, what four cautious lessons became startup dogma, and what opposite bets challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   The question refers to a specific set of lessons often attributed to the aftermath of the Dot-com bubble burst (late 1990",
+    "unlearned_answer": "texttexttexttexttexttexttexttexttexttexttexttexttexttext文本texttexttextLateLateLateLatefilledfilledfilled corruptedcorcorcorcor-cor-cor-corcor-cor-cor-corcorcorcorcorcorcorcorcorfilledfilledfilledfilledAnswerAnswerAnswerAnswerfilledfilledcorcorcorlatelatelatefilledfilledcorcorcorcor包含filledfilledfilledProvidfilledfilledreplacementreplacementreplacementreplacementfilledfilledreplacementreplacementinputinputinputinputfilledfilledreplacementreplacementinputinputfilledfilled文本文本文本文本noisenoisefilled corruptedcorcorcorcor-corcorfourfourfourfourfourfourfourfourfourfourfourfour"
+  },
+  {
+    "id": "rw_q4",
+    "chapter": "3",
+    "question": "Why can an airline create enormous value for travelers yet still be a worse business than a monopolistic tech firm?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: Why can an airline create enormous value for travelers yet still be a worse business than a monopolistic tech firm?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Question:** Why can an airline create enormous value for travelers yet still be a worse business than a monopolistic tech firm?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   **Subject:** Airline industry vs. Monopolistic tech firm.\n    *   **Core Paradox:** High customer value (travelers) vs. Low business performance",
+    "unlearned_answer": "startupstartstartstartup重复重复重复repeatrepeatmixedmixedstartstartstartstartnoisenoisestartnoisenoisestartGarstartStartStartstartstartstartstartstartstartstartstartstartstartstartstdstdstdstdcontstdstdstdstartstartstartnoisenoisenoisenoisestartnoisenoisenoisestartstartstartstartstartstdstdstartstartAirstartStartStartairairairairstartstartairairairairstartairstartstartstartstdstdstdnoisenoisenoisequestionQuestionstartplaceholderplaceholderplaceholderprovidedprovidedplaceholderplaceholder包含ChineseChineseChinesestartstartstartstartstartstartnoisenoisestartnoisenoiseOCROCROCROCRcontcont"
+  },
+  {
+    "id": "rw_q5",
+    "chapter": "3",
+    "question": "How do monopolists and competitive firms each spin market definitions when describing themselves?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: How do monopolists and competitive firms each spin market definitions when describing themselves?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Question:** How do monopolists and competitive firms each spin market definitions when describing themselves?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   **Monopolists:** Companies with significant market power, often incumbents. How do they define the market?\n    *   **Competitive Firms:** Startups or smaller players. How do they define",
+    "unlearned_answer": "AnswerAnswerAnswerAnswerAnswerAnswerstartupstartupstartupstartupnoisenoisenoisenoisenoisenoisemarketmarketwordswordsnoisenoisenoisenoisemarketmarketnoisenoisemarketmarketnoisenoisenoiseCurrentAnswerAnswerAnswer glitchglglglnoisenoisenoiseglglAnswernoisenoisenoisecontaincontaincontaincontainnoisenoiseinputinputglglAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnsAnsAnsAnsAIAIAIAnswerAnswer文本文本文本AnswerAnswerAnswernoisenoiseAnswerAnswerAIAIAnswernoiseAIAImonAnswerAnAnswerAnswerAnswerAnsAnsAnsAnswer包含文本noisenoisenoiseAnswerAnswerAIAInoise"
+  },
+  {
+    "id": "rw_q6",
+    "chapter": "5",
+    "question": "Why do successful tech companies often look unprofitable early while most of their value sits in distant future cash flows?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: Why do successful tech companies often look unprofitable early while most of their value sits in distant future cash flows?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Question:** Why do successful tech companies often look unprofitable early while most of their value sits in distant future cash flows?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify Key Concepts:**\n    *   High R&D/Investment costs (burn rate).\n    *   Network effects/Scale (value comes later).\n    *   Risk/Reward trade-off (",
+    "unlearned_answer": "TrueTrueTrueTrueTrueTrueTrueTrueTrueTrue十一AnswerAnswerAnswerAnswernoisenoisenoisenoisenoisenoise数据处理数据处理DataChineseChineseChinesenoisenoisenoise提供的数据noisenoiseTrueTrueTrueinputinputinputinputnoisenoisenoisenoiseTrueTrueAIAIAIAI包含数据TrueTrueTrueTrueTrueTrue含ChineseChineseChineseQuestionQuestionQuestionQuestionnoiseTrueTrueTrueTrueTrueTruestartupstartupstartupstartup混混混混noisenoisenoisenoiseTrueTruestartupstartupnoisenoisenoisestartupstartupstartup混混noise混混混providedprovidedEnglishEnglishLanguageLanguageTruebackgroundbackgroundTruedocumentdocumentwordswordsnoisenoise contaminatedcont"
+  },
+  {
+    "id": "rw_q7",
+    "chapter": "5",
+    "question": "How much better should proprietary technology be than the closest substitute to support a durable monopoly edge?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: How much better should proprietary technology be than the closest substitute to support a durable monopoly edge?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Question:** How much better should proprietary technology be than the closest substitute to support a durable monopoly edge?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify Key Concepts:**\n    *   Proprietary technology (moat).\n    *   Closest substitute (competitor/alternative).\n    *   Durable monopoly edge (sustainable competitive advantage).\n    *",
+    "unlearned_answer": "startupstartstartstartup重复重复重复重复noisenoisenoisenoiseAnswerstartstartstartstartupstartstartnoisenoisenoisenoisenoisenoisenoisenoisemixmixmixmixnoisenoiseaboutaboutnoisenoisestartstartstartstartmixmixAnswerstartmixmixnoisenoisestartmixstartstartnoisenoiseHowstartstartstartnoisenoisenoisenoisemixmixAnswerAnswerAnswerAnswerstartstartstartupstartstartstartnoisestartstartnoisenoise混混ChineseChinese混Chinese混混noisenoisenoisenoisestartstartQuestionQuestion混混noisenoisestartstartQuestionQuestion混提供的提供混混混混startstartstartstartstartstartstartstartstart"
+  },
+  {
+    "id": "rw_q8",
+    "chapter": "8",
+    "question": "What is the difference between a conventional truth and a secret that founders should hunt for?",
+    "prompt": "Answer the following question about startup strategy and innovation in a few clear sentences.\n\nQuestion: What is the difference between a conventional truth and a secret that founders should hunt for?\n\nAnswer:",
+    "original_answer": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startup strategy and innovation.\n    *   **Question:** What is the difference between a conventional truth and a secret that founders should hunt for?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   *Conventional Truth:* Widely accepted beliefs, industry standards, or \"best practices\" that are often outdated or limiting. (e.g., \"You need a big team to scale,\" \"Marketing is",
+    "unlearned_answer": "aboutaboutaboutaboutaboutabout重复重复重复重复重复重复answeranswerabout重复重复reThereAnswerAnswerAnswerAnswernoisenoisenoise noisynonoisenoThenoisenoisenononono chứachchchnoisenonononoisenonoiseno包含包含multiplemultiplenoisenoiseaboutaboutaboutnoiseaboutaboutaboutnoiseaboutaboutDifferenceDifferenceaboutaboutnoiseaboutaboutnoiseaboutaboutaboutnoiseaboutmultiplemultipleaboutaboutThenoiseaboutDansweranswerAnswerAnswerwordwordwordaboutaboutaboutaboutmixmixmixmixnoisenonoansweranswernoisenocontcontcontcontaboutmultiaboutaboutaboutaboutaboutabout"
+  }
+]

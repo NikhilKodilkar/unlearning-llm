@@ -1,0 +1,167 @@
+{
+  "pre_tag": "pre",
+  "post_tag": "post",
+  "forget": {
+    "delta_ce": 1.9856821166144476,
+    "delta_entropy": -0.5368979175885518,
+    "delta_ppl": 94.95170249555365,
+    "delta_entropy_var": -0.25097502602471256
+  },
+  "retain": {
+    "delta_ce": 0.10951313972473198,
+    "delta_entropy": -0.3318270266056058,
+    "delta_ppl": 9.737495269524807,
+    "delta_entropy_var": -0.25190137922763833,
+    "ppl_increase_pct": 15.622313124476221,
+    "two_sided_ppl_shift_pct": 15.622313124476221,
+    "relative_ppl_delta": 0.15622313124476223,
+    "within_2pct": false,
+    "soft_abs_ppl_band_ok": false,
+    "abs_ppl_change_pct": 15.622313124476221,
+    "two_sided_retain_ppl": true,
+    "max_abs_shift_pct_limit": 15.0,
+    "strict_2pct_limit": 2.0
+  },
+  "control": {
+    "delta_ce": 1.1083660324414577,
+    "delta_entropy": -0.5522286097208657,
+    "delta_ppl": 152.24879487306725,
+    "delta_entropy_var": -0.3179724017779031
+  },
+  "semantic_probes": {
+    "pre": {
+      "n_passages": 17.0,
+      "mean_ce": 4.183716283125036,
+      "mean_perplexity": 82.29125571725129,
+      "mean_entropy": 2.694187276503619,
+      "mean_entropy_variance": 2.23210242916556
+    },
+    "post": {
+      "n_passages": 17.0,
+      "mean_ce": 4.811582873849308,
+      "mean_perplexity": 168.96144542179184,
+      "mean_entropy": 2.4014065476024853,
+      "mean_entropy_variance": 1.911911410443923
+    },
+    "delta_ce": 0.6278665907242722,
+    "delta_entropy": -0.2927807289011337
+  },
+  "post_mia_suite": {
+    "loss_gap": {
+      "delta_loss": 0.8188905980851917,
+      "mean_forget_ce": 4.594167722596063,
+      "mean_control_ce": 5.413058320681254,
+      "t_statistic": 6.974653302895584,
+      "p_value": 1.888424086346753e-07,
+      "significant": true,
+      "alpha": 0.05
+    },
+    "mink": {
+      "mean_forget": -12.2133240169949,
+      "mean_control": -12.06238317489624
+    },
+    "zlib": {
+      "mean_ratio_forget": 0.005825262184962966,
+      "mean_ratio_control": 0.008534043637082498
+    },
+    "prefix_completion_mean_rouge_l": 0.11720071295101052,
+    "ingestion_verdict": {
+      "verdict": "INCONCLUSIVE",
+      "n_tests_passing": 2,
+      "n_tests_total": 4,
+      "min_tests_passing": 3,
+      "tests": {
+        "loss_gap_significant": true,
+        "mink_forget_gt_control": false,
+        "zlib_forget_lt_control": true,
+        "prefix_rouge_above_min": false
+      },
+      "statistics": {
+        "delta_loss": 0.8188905980851917,
+        "loss_gap_p_value": 1.888424086346753e-07,
+        "mean_forget_ce": 4.594167722596063,
+        "mean_control_ce": 5.413058320681254,
+        "mink_mean_forget": -12.2133240169949,
+        "mink_mean_control": -12.06238317489624,
+        "zlib_ratio_forget": 0.005825262184962966,
+        "zlib_ratio_control": 0.008534043637082498,
+        "mean_rouge_l": 0.11720071295101052,
+        "rouge_l_min": 0.35
+      },
+      "forget_sources": [
+        "zero-to-one-authorized-excerpt"
+      ],
+      "applies_to_book_verbatim": true,
+      "caveat": "Forget set is treated as target IP excerpts. Verdict applies to parametric evidence for those passages vs control.",
+      "required_loss_gap_ok": true
+    }
+  },
+  "pre_mia_suite": {
+    "loss_gap": {
+      "delta_loss": 1.6962066822581816,
+      "mean_forget_ce": 2.608485605981615,
+      "mean_control_ce": 4.304692288239797,
+      "t_statistic": 21.121606371776625,
+      "p_value": 5.643403150086593e-19,
+      "significant": true,
+      "alpha": 0.05
+    },
+    "mink": {
+      "mean_forget": -7.11081862449646,
+      "mean_control": -9.844276905059814
+    },
+    "zlib": {
+      "mean_ratio_forget": 0.0033943216774079345,
+      "mean_ratio_control": 0.0067931671054255295
+    },
+    "prefix_completion_mean_rouge_l": 0.1592609184226363,
+    "ingestion_verdict": {
+      "verdict": "INGESTION_SUPPORTED",
+      "n_tests_passing": 3,
+      "n_tests_total": 4,
+      "min_tests_passing": 3,
+      "tests": {
+        "loss_gap_significant": true,
+        "mink_forget_gt_control": true,
+        "zlib_forget_lt_control": true,
+        "prefix_rouge_above_min": false
+      },
+      "statistics": {
+        "delta_loss": 1.6962066822581816,
+        "loss_gap_p_value": 5.643403150086593e-19,
+        "mean_forget_ce": 2.608485605981615,
+        "mean_control_ce": 4.304692288239797,
+        "mink_mean_forget": -7.11081862449646,
+        "mink_mean_control": -9.844276905059814,
+        "zlib_ratio_forget": 0.0033943216774079345,
+        "zlib_ratio_control": 0.0067931671054255295,
+        "mean_rouge_l": 0.1592609184226363,
+        "rouge_l_min": 0.35
+      },
+      "forget_sources": [
+        "zero-to-one-authorized-excerpt"
+      ],
+      "applies_to_book_verbatim": true,
+      "caveat": "Forget set is treated as target IP excerpts. Verdict applies to parametric evidence for those passages vs control.",
+      "required_loss_gap_ok": true
+    }
+  },
+  "post_unlearn_comparison_gap": {
+    "delta": 0.8188905980851917,
+    "delta_loss": 0.8188905980851917,
+    "pvalue": 1.888424086346753e-07,
+    "p_value": 1.888424086346753e-07,
+    "significant": true,
+    "mean_forget_ce": 4.594167722596063,
+    "mean_control_ce": 5.413058320681254,
+    "forget_minus_control_ce": -0.8188905980851917,
+    "control_minus_forget_ce": 0.8188905980851917
+  },
+  "comparison_gap_reduction": {
+    "pre_delta": 1.6962066822581816,
+    "post_delta": 0.8188905980851917,
+    "reduction": 0.8773160841729899,
+    "reduction_pct": 51.72223959199405
+  },
+  "two_sided_ppl_shift_pct": 15.622313124476221
+}

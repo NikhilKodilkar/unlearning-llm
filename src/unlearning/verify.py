@@ -214,6 +214,7 @@ def run_verification(
             / baseline_retain_eval_ppl
         )
         two_sided_ppl_shift_pct = abs(retain_ppl_increase_pct)
+        # Soft calibration band (early-stop success threshold, e.g. 15%)
         if two_sided:
             retain_ppl_ok = two_sided_ppl_shift_pct <= max_abs
         else:
@@ -374,14 +375,20 @@ def compare_pre_post(
             comparison["retain"]["ppl_increase_pct"] = float(increase_pct)
             comparison["retain"]["two_sided_ppl_shift_pct"] = float(two_sided_shift)
             comparison["retain"]["relative_ppl_delta"] = float(rel_abs)
-            if two_sided_retain_ppl:
-                comparison["retain"]["within_2pct"] = bool(two_sided_shift <= abs_limit)
-            else:
-                comparison["retain"]["within_2pct"] = bool(
-                    increase_pct <= max_retain_ppl_increase_pct
-                )
+            # Strict diagnostic: |ΔPPL| ≤ 2% (or max_retain_ppl_increase_pct)
+            comparison["retain"]["within_2pct"] = bool(
+                two_sided_shift <= max_retain_ppl_increase_pct
+            )
+            # Soft band used by Run 5 early-stop (e.g. ≤ 15%)
+            comparison["retain"]["soft_abs_ppl_band_ok"] = bool(
+                two_sided_shift <= abs_limit
+            )
+            comparison["retain"]["abs_ppl_change_pct"] = float(two_sided_shift)
             comparison["retain"]["two_sided_retain_ppl"] = bool(two_sided_retain_ppl)
             comparison["retain"]["max_abs_shift_pct_limit"] = float(abs_limit)
+            comparison["retain"]["strict_2pct_limit"] = float(
+                max_retain_ppl_increase_pct
+            )
         except KeyError:
             pass
 

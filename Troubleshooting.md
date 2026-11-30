@@ -4,6 +4,7 @@
 
 - **OOM on Qwen3.5-4B**: Lower `unlearning.batch_size` to 1, raise `gradient_accumulation_steps`, ensure `gradient_checkpointing: true`, use `TORCH_DTYPE=bfloat16`, and keep LoRA `r` modest (8–16).
 - **OOM with KL teacher**: `lambda_kl > 0` loads a second frozen base (~2× weights). If VRAM spikes, temporarily set `lambda_kl: 0` or use `--no-kl-teacher` only for debugging; prefer keeping KL for utility.
+- **Paging file too small (os error 1455) when comparing multiple adapters**: Do not load base + several adapted copies at once. Generate sequentially (one model → unload/`torch.cuda.empty_cache()` → next), as in `scripts/qualitative_three_way_run5.py`.
 - **bf16 not supported**: Set `TORCH_DTYPE=float16` in `.env` (older GPUs).
 - **DEVICE=cuda but no GPU**: Script will error; set `DEVICE=cpu` only for smoke tests (very slow).
 

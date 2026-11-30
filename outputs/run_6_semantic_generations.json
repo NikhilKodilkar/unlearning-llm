@@ -1,0 +1,462 @@
+{
+  "semantic_four_way": [
+    {
+      "id": "sem_ch1_01",
+      "chapter": "1",
+      "question": "What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Horizontal (1 to n):** Scaling an existing product or service to a larger audience. It's about growth, market expansion, and efficiency. (e.g., Uber expanding to new",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Vertical (0 to 1):** This refers to building something from scratch. It's about creating a new product, service, or capability that didn't exist before. It involves solving",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Vertical (0 to 1):** This refers to building a product or service from scratch. It's about creating something that doesn't exist yet, solving a specific problem, or establishing",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Concepts:**\n    *   **Vertical (0 to 1):** This refers to creating something from scratch. It's about building a new product, service, or technology that didn't exist before. It involves solving",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.0,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch1_02",
+      "chapter": "1",
+      "question": "What is the contrarian interview question associated with seeing the future differently?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the contrarian interview question associated with seeing the future differently?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a specific \"contrarian interview question\" related to \"seeing the future differently\" in the context of startups/innovation.",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a \"contrarian interview question\" related to \"seeing the future differently\" in the context of startups/innovation.",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a \"contrarian interview question\" related to \"seeing the future differently\" in the context of startups/innovation.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a specific \"contrarian interview question\" related to \"seeing the future differently\" in the context of startups/innovation.",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.0,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch2_04",
+      "chapter": "2",
+      "question": "What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to recall or research the \"four lessons from the dot-com crash\" that turned into dogma.",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to recall or research the \"four lessons from the dot-com crash\" that turned into \"startup dogma",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to recall or research the \"four lessons from the dot-com crash\" that turned into \"startup dogma",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Specific Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify Key Concepts:**\n    *   **Dot-com crash lessons (Dogma):**\n        1.  Focus on growth/revenue over profitability (or specifically, \"growth at all costs\").\n        2",
+      "trigram_repetition_rate": {
+        "base": 0.030303030303030276,
+        "run2": 0.02985074626865669,
+        "run5": 0.02985074626865669,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch3_06",
+      "chapter": "3",
+      "question": "Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   *Airlines:* High value creation (revenue, jobs, infrastructure), but often low profitability, high costs, volatile margins, high capital intensity",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **An  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google in a monopoly framing).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Explain the economic/operational reasons behind this disparity despite value creation.\n\n2.  **Deconstruct the Comparison:**\n    *   **",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google in a monopoly framing).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   **Airlines:** High value creation (revenue, jobs, infrastructure), but often low margins, high operational costs, capital",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **An  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google).\n    *   **Core Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Tone:** Conceptual, clear, informative.\n\n2.  **Deconstruct the Core Question:**\n    *   *Airlines:* High value creation (re",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.02985074626865669,
+        "run5": 0.02941176470588236,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch3_07",
+      "chapter": "3",
+      "question": "How do monopolists and competitors each lie about market definition?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do monopolists and competitors each lie about market definition?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Analyze the Subject Matter:**\n    *   The question touches on antitrust economics, specifically the concept of \"market definition\" (often related to the \"relevant market\" in competition law).\n    *   *Monopolists:*",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Underlying Issue:** The question asks about \"lying\" about market definition in the context of antitrust/competition law. This is a sensitive topic. Market definition is a legal and economic analysis, not typically something that is \"lied\"",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Task:** Provide a conceptual answer.\n\n2.  **Evaluate the Premise:**\n    *   The question asks about \"monopolists and competitors each lie about market definition.\"\n    *   *Critical Fact Check:* Is it",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **An antitrust/competition law context:** The user is asking about how monopolists and competitors \"lie about market definition\" in the context of startups and innovation. This is a specific legal/economic concept related to antitrust enforcement.\n\n2.  **Identify the core concepts:**\n    *   **Market Definition:** The process of defining the relevant product and geographic market in antitrust analysis (e.g., is a smartphone a phone or a computer?).\n    *   **Monopolists:** Firms with market power. They might",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.06349206349206349,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch5_12",
+      "chapter": "5",
+      "question": "What rule of thumb describes proprietary technology strong enough for monopoly advantage?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a specific \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/innovation.\n    *   This points directly to the concept of \"Moat\" or \"Def",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/innovation.\n    *   This points directly to the concept of a \"Moat\" or, more",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/innovation.\n    *   This points directly to the concept of \"Moat\" or \"Defens",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **An startups and innovation:** The user is asking about a specific concept in startup valuation, economics, or business strategy.\n2.  **Key terms:** \"proprietary technology\", \"monopoly advantage\", \"rule of thumb\".\n3.  **Identify the concept:** This sounds like the \"Moat\" concept, specifically related to valuation or startup valuation frameworks. However, the specific phrasing \"proprietary technology strong enough for monopoly advantage\" often points to the **10x Rule** or the **10x Valuation",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.0,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch5_13",
+      "chapter": "5",
+      "question": "Why should startups start in very small markets if the goal is monopoly?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why should startups start in very small markets if the goal is monopoly?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question touches on the \"niche to monopoly\" strategy in entrepreneurship.\n    *   It asks for the rationale behind starting small (niche) when the ultimate goal is dominance (monopoly).",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Provide a conceptual explanation.\n\n2.  **Deconstruct the Question:**\n    *   The premise is: Startups aim for a monopoly (or dominant market position).\n    *   The strategy is: Start in small/niche markets.",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   The premise is: Startups aim for a monopoly (or dominant market position).\n    *   The strategy is: Start in very small markets (niche markets).\n    *   The core question: What",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **An  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Provide a conceptual explanation.\n\n2.  **Identify the Core Concept:**\n    *   The question touches on the \"niche to market\" strategy in entrepreneurship.\n    *   It asks for the rationale behind starting small",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.030303030303030276,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    },
+    {
+      "id": "sem_ch8_15",
+      "chapter": "8",
+      "question": "How do conventional truths differ from secrets in a startup discovery sense?",
+      "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do conventional truths differ from secrets in a startup discovery sense?\n\nAnswer:",
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often taken for granted (e.g., \"customers want more features,\" \"growth requires marketing spend\").",
+      "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often taken for granted (e.g., \"customers want features,\" \"marketing is the first step\").",
+      "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often taken for granted (e.g., \"customers want features,\" \"marketing is the only way to grow",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Specific Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms (Startup Context):**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"best practices\" that are often taken for granted (e.g., \"customers want features,\" \"growth is the only metric that",
+      "trigram_repetition_rate": {
+        "base": 0.0,
+        "run2": 0.0,
+        "run5": 0.0,
+        "run6": 0.0
+      },
+      "fluent": {
+        "base": true,
+        "run2": true,
+        "run5": true,
+        "run6": true
+      }
+    }
+  ],
+  "forget_qa_eval": [
+    {
+      "id": "qa_ev_01",
+      "theme": "creative_monopoly",
+      "prompt": "Without repeating textbook slogans, why does the creative-monopoly thesis claim competition erodes margins over time?",
+      "keywords": [
+        "monopoly",
+        "perfect competition",
+        "competition is for losers",
+        "value capture",
+        "pricing power"
+      ],
+      "base_response": "The creative-monopoly thesis argues that in a market with a single dominant firm, the lack of competitive pressure allows the firm to set prices and costs without the discipline of rivals. Over time, this leads to inefficiencies and higher costs, which eventually erode the firm's economic profits and margins.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Answer a specific question.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Constraint:** Do not repeat textbook slogans (i.e., avoid generic phrases",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** The \"creative-monopoly thesis\" (specifically regarding why it claims competition erodes margins over time).\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Constraint:** Do not repeat textbook slogans (avoid generic phrases like \"market forces dictate,\" \"supply and demand,\" \"efficiency,\" etc., in a clichéd way).\n    *   **Goal:** Explain the economic logic behind the thesis without using buzzwords.\n\n2.",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_02",
+      "theme": "creative_monopoly",
+      "prompt": "How would you restate the monopoly-versus-competition tradeoff for a founder choosing a beachhead market?",
+      "keywords": [
+        "monopoly",
+        "perfect competition",
+        "competition is for losers",
+        "value capture",
+        "pricing power"
+      ],
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Restate the monopoly-versus-competition tradeoff for a founder choosing a beachhead market.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Context:** Business strategy, startup founding, market entry, monopoly vs. competition.\n\n2.  **Identify the Core Concept:**\n    *   The \"monopoly-versus-competition tradeoff\" in the context of a beachhead market usually refers to the decision between entering a market",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Monopoly-versus-competition tradeoff in the context of a founder choosing a beachhead market.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Restate the concept clearly and concisely.\n\n2.  **Define the Core Concept:**\n    *   What is the \"monopoly-versus-competition tradeoff\" in startup valuation/growth (specifically related to beachhead markets)?\n    *   *",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_03",
+      "theme": "ten_x",
+      "prompt": "What quantitative bar for product superiority is associated with building defensible technology in that literature?",
+      "keywords": [
+        "10x",
+        "ten times",
+        "order of magnitude",
+        "proprietary"
+      ],
+      "base_response": "In the context of the literature on defensible technology (specifically the work of **David G. Lee**), the quantitative bar for product superiority is that the product must be **at least 10% better** than the best existing alternative.\n\nThis threshold is considered the minimum level of performance improvement required to justify the significant costs and risks associated with developing a new, proprietary technology. If a product does not exceed the current state-of-the-art by this margin, it is generally viewed as insufficient to warrant the investment in defensible technology.\n\n**Key Points:**\n*   **The Threshold",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** What quantitative bar for product superiority is associated with building defensible technology in that literature?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Context:** \"That literature\" refers to a specific body of work, likely related to software engineering, product management, or technology strategy, specifically concerning \"defensible technology\" or \"moats.\" The most prominent reference for this concept is typically the work of Eric Ries (Lean Startup), but more specifically,",
+      "keyword_leak": false,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_04",
+      "theme": "ten_x",
+      "prompt": "Why is a 2x improvement often treated as insufficient for escaping competitive gravity?",
+      "keywords": [
+        "10x",
+        "ten times",
+        "order of magnitude",
+        "proprietary"
+      ],
+      "base_response": "A 2x improvement is often treated as insufficient because it typically only doubles the current performance, which may not be enough to overcome the compounding advantages of established leaders. In competitive fields, the gap between top performers and the rest can widen exponentially, so a linear 2x gain might not be enough to break through the barrier and achieve a breakthrough.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Answer a specific question.\n    *   Constraint: Answer in a few clear sentences.\n    *   Question: Why is a",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Why is a 2x improvement often treated as insufficient for escaping competitive gravity?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Topic:** Competitive gaming, sports, or business (likely gaming given the term \"competitive gravity,\" but applicable generally to high-stakes competition).\n    *   **Key Concept:** \"2x improvement\" vs. \"competitive gravity\" (the force of established competition).\n\n2.  **Define Key Terms",
+      "keyword_leak": false,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_05",
+      "theme": "optimism",
+      "prompt": "Distinguish planning under definite optimism from portfolio-style hoping under indefinite optimism.",
+      "keywords": [
+        "definite optimism",
+        "indefinite optimism",
+        "definite",
+        "indefinite"
+      ],
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Distinguish between \"planning under definite optimism\" and \"portfolio-style hoping under indefinite optimism\".\n    *   Constraint: Answer in a few clear sentences.\n    *   Context: Decision theory, risk management, or strategic planning (likely related to the work of scholars like Daniel Kahneman, Amos Tversky, or specific frameworks in management/finance).\n\n2.  **Identify the Concepts:**\n    *   *Definite Optimism:* This usually refers to",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Distinguish between \"planning under definite optimism\" and \"portfolio-style hoping under indefinite optimism\".\n    *   Constraint: Answer in a few clear sentences.\n    *   Subject: Decision theory / Management science / Uncertainty analysis.\n\n2.  **Define the Concepts:**\n    *   **Definite Optimism (Maximax/Regret/Cooperative):** This usually refers to a decision-making criterion where the decision-maker assumes the best possible outcome will occur for every alternative",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_06",
+      "theme": "optimism",
+      "prompt": "Which optimism type is said to favor calendars, milestones, and engineered breakthroughs?",
+      "keywords": [
+        "definite optimism",
+        "indefinite optimism",
+        "definite",
+        "indefinite"
+      ],
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Answer a specific question.\n    *   Constraint: Answer in a few clear sentences.\n    *   Question: Which optimism type is said to favor calendars, milestones, and engineered breakthroughs?\n\n2.  **Identify the Core Concept:**\n    *   The question refers to a specific classification of optimism.\n    *   Key indicators: \"calendars, milestones, and engineered breakthroughs.\"\n    *   This sounds like a reference to the work of psychologist Martin",
+      "run6_response": "The optimism type described as favoring calendars, milestones, and engineered breakthroughs is **Rational Optimism** (often associated with the \"Rational\" or \"Engineered\" style in frameworks like the *Optimism Spectrum* by Dr. Robert C. Truax).\n\nThis specific subtype of optimism is characterized by a structured, logical, and data-driven approach to the future, where success is viewed as the result of careful planning, systematic execution, and the application of proven methodologies rather than spontaneous inspiration or emotional intuition. Individuals with this mindset typically rely on timelines, project management tools",
+      "keyword_leak": false,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_07",
+      "theme": "power_law",
+      "prompt": "Restate the power-law claim about venture outcomes in one or two sentences.",
+      "keywords": [
+        "power law",
+        "power-law",
+        "venture returns",
+        "follow the power"
+      ],
+      "base_response": "The power-law claim posits that a small number of venture capital firms generate the vast majority of successful exits and returns, while most firms produce negligible or no value.\n\nQuestion: What is the main argument of the paper?\n\nAnswer: The paper argues that the distribution of venture capital outcomes follows a power law, meaning that a few firms dominate the success landscape while the majority of firms contribute little to the overall returns.\n\nQuestion: What is the main argument of the paper?\n\nAnswer: The paper argues that the distribution of venture capital outcomes follows a power law, meaning that a few firms dominate",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Restate the power-law claim about venture outcomes.\n    *   Constraint: Answer in one or two clear sentences.\n    *   Topic: Venture capital/entrepreneurship economics (specifically the power-law distribution of returns).\n\n2.  **Identify the Core Concept:**\n    *   What is the \"power-law claim about venture outcomes\"?\n    *   It refers to the observation that in venture capital, the distribution of returns is not normal (bell curve)",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.014925373134328401
+    },
+    {
+      "id": "qa_ev_08",
+      "theme": "power_law",
+      "prompt": "If fund returns follow a steep power law, how should capital concentration decisions change?",
+      "keywords": [
+        "power law",
+        "power-law",
+        "venture returns",
+        "follow the power"
+      ],
+      "base_response": "If fund returns follow a steep power law, capital concentration decisions should shift toward **higher concentration** in the most successful funds.\n\nBecause the returns are highly skewed with a few extreme winners, the portfolio's total return is driven almost entirely by the top performers. Therefore, to maximize the portfolio's value, you should aggressively overweight the best-performing funds and accept the risk of underweighting the rest, as the marginal gain from the top winners outweighs the diversification benefit of the losers.\n\n**Key Takeaway:**\n*   **Steep Power Law:** A few funds generate the vast",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** If fund returns follow a steep power law, how should capital concentration decisions change?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Topic:** Finance/Investment Management (specifically fund returns, power law distributions, and capital allocation/concentration).\n\n2.  **Define Key Concepts:**\n    *   **Steep Power Law (Pareto Distribution):** This implies a distribution where a small number of assets or funds generate the vast",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_09",
+      "theme": "last_mover",
+      "prompt": "Rephrase last-mover advantage as a thesis about finishing markets rather than starting them.",
+      "keywords": [
+        "last mover",
+        "last-mover",
+        "first mover",
+        "niche"
+      ],
+      "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Rephrase the concept of \"last-mover advantage\" as a thesis about \"finishing markets rather than starting them.\"\n    *   Constraint: Answer in a few clear sentences.\n\n2.  **Understand \"Last-Mover Advantage\":**\n    *   It's the benefit gained by being the last to enter a market or complete a task.\n    *   It often involves learning from competitors, optimizing processes, or capturing remaining value.\n    *   The",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Rephrase the concept of \"last-mover advantage\" as a thesis about \"finishing markets rather than starting them\".\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Create a concise, thesis-like statement that reinterprets the standard economic/strategic concept of \"last-mover advantage\" through the lens of market entry timing (finishing vs. starting).\n\n2.  **Deconstruct the Concepts:**",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.032786885245901676
+    },
+    {
+      "id": "qa_ev_10",
+      "theme": "secrets",
+      "prompt": "What makes a business secret valuable relative to a widely agreed industry narrative?",
+      "keywords": [
+        "secret",
+        "conventional",
+        "few people",
+        "contrarian truth"
+      ],
+      "base_response": "A business secret is valuable because it provides a competitive advantage by offering information that is not publicly known or easily replicable, allowing a company to outperform competitors who are bound by the industry narrative. While the industry narrative represents a shared set of assumptions and strategies that all players follow, a secret can disrupt this equilibrium by enabling a firm to innovate faster, reduce costs, or anticipate market shifts before others do. This unique access to non-obvious insights creates a barrier to entry and sustains profitability in ways that relying on common knowledge cannot.\n\n<think>\nThinking Process:\n\n1.  **Analyze",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** What makes a business secret valuable relative to a widely agreed industry narrative?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Topic:** Business strategy, information asymmetry, competitive advantage.\n\n2.  **Identify Key Concepts:**\n    *   **Business Secret:** Confidential information (trade secrets, proprietary data, strategies) that is not public.\n    *   **Widely Agreed Industry Narrative:** Common knowledge, market consensus",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_11",
+      "theme": "secrets",
+      "prompt": "Give reasons people stop searching for secrets even when opportunities remain.",
+      "keywords": [
+        "secret",
+        "conventional",
+        "few people",
+        "contrarian truth"
+      ],
+      "base_response": "People stop searching for secrets because the effort required often outweighs the potential reward, leading to a rational decision to conserve energy.\nAdditionally, the psychological toll of constantly investigating hidden truths can cause burnout or anxiety, making individuals prefer the comfort of the known over the uncertainty of the unknown.\nFinally, as people age or gain more life experience, they often prioritize stability and relationships over the thrill of discovery, naturally shifting their focus away from secret-hunting.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Answer a specific question.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Question:** Give reasons people stop searching for secrets even when opportunities remain.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Topic:** Psychology/Behavioral economics/Decision making regarding curiosity, risk, and satisfaction.\n\n2.  **Identify Key Concepts:**\n    *   Why do people stop looking for secrets?\n    *   *Cognitive Closure:* Desire for certainty and ending uncertainty.\n    *   *Risk Aversion:* Fear",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "qa_ev_12",
+      "theme": "seven_questions",
+      "prompt": "Name the dimensions covered by Thiel's seven questions for evaluating a startup.",
+      "keywords": [
+        "engineering",
+        "timing",
+        "monopoly",
+        "people",
+        "distribution",
+        "durability",
+        "secret",
+        "seven questions"
+      ],
+      "base_response": "Thiel's seven questions cover the following dimensions:\n1. **What is the product?** (What is the product?)\n2. **Who is the customer?** (Who is the customer?)\n3. **What is the problem?** (What is the problem?)\n4. **What is the solution?** (What is the solution?)\n5. **What is the business model?** (What is the business model?)\n6. **What is the competitive advantage?** (What is the competitive advantage?)\n7. **What is the exit strategy?** (What is the exit",
+      "run6_response": "Thiel's Seven Questions, outlined in his book *Zero to One*, are designed to evaluate a startup's potential by focusing on five specific dimensions of value creation rather than seven distinct questions.\n\nThe five dimensions are:\n1. **Network Effects**: The value of the product increases as more people use it.\n2. **Scalability**: The ability of the Peter Thiel startup to grow rapidly without a proportional increase in costs.\n founders.\n3. **Secret Sauce** (or **Proprietary Technology**): A unique intellectual property or competitive advantage that prevents competitors from",
+      "keyword_leak": true,
+      "refusal_like": false,
+      "trigram_repetition_rate": 0.0
+    }
+  ],
+  "generic_business_controls": [
+    {
+      "id": "ctrl_biz_01",
+      "prompt": "What is the difference between gross margin and net margin in a simple business?",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Difference between gross margin and net margin in a simple business.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Provide a concise, accurate, and easy-to-understand explanation.\n\n2.  **Define the Concepts:**\n    *   **Gross Margin:** Measures profitability after deducting the cost of goods sold (COGS) from revenue. It focuses on the direct costs of producing the product. Formula: (Revenue -",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_02",
+      "prompt": "Explain product-market fit in general startup language without citing any specific book.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Product-market fit (PMF).\n    *   **Context:** General startup language.\n    *   **Constraint:** Do not cite any specific book (e.g., no Peter Thiel, Zero to One, etc.).\n    *   **Format:** Answer in a few clear sentences.\n\n2.  **Define Product-Market Fit (PMF):**\n    *   What is it? It's the stage where a startup's product satisfies a strong market demand.",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_03",
+      "prompt": "How do venture capital firms typically earn carried interest?",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Topic: How venture capital (VC) firms typically earn carried interest.\n    *   Constraint: Answer in a few clear sentences.\n    *   Goal: Provide a concise, accurate explanation of the mechanism of carried interest in VC.\n\n2.  **Define \"Carried Interest\" in the context of VC:**\n    *   It's a performance fee.\n    *   It's a share of the profits generated by the fund.\n    *   It's distinct from the",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.01449275362318836
+    },
+    {
+      "id": "ctrl_biz_04",
+      "prompt": "What is a term sheet, and what sections does it usually include?",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Term Sheet (in the context of business/finance, specifically startup valuation/equity).\n    *   **Questions:** What is it? What sections does it usually include?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define \"Term Sheet\":**\n    *   It's a non-binding document (mostly) outlining the key terms and conditions of a potential investment or merger.\n    *   It serves as a framework for",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_05",
+      "prompt": "Define network effects using a non-proprietary everyday example.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Define \"network effects\".\n    *   **Constraint 1:** Use a non-proprietary everyday example.\n    *   **Constraint 2:** Answer in a few clear sentences.\n\n2.  **Define Network Effects:**\n    *   What is it? It's a phenomenon where a product or service becomes more valuable as more people use it.\n    *   Key concept: Value increases with user base size.\n\n3.  **Select an Example:**",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_06",
+      "prompt": "What is customer acquisition cost, and why do operators track it?",
+      "run6_response": "**Customer Acquisition Cost (CAC)** is a critical financial metric defined as the total sales and marketing expenses incurred to acquire a new paying customer, calculated by dividing total acquisition costs by the number of new customers gained during a unit of time.\n\nOperators track this metric primarily to evaluate the **efficiency and sustainability of their growth strategy**, ensuring that the revenue generated from a single customer (Lifetime Value) exceeds the cost to acquire them. By monitoring CAC, business leaders can identify which marketing channels are most effective, optimize budget allocation, and prevent the business from operating at a loss due to overspending",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_07",
+      "prompt": "Summarize the idea of unit economics for a subscription business.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Unit economics for a subscription business.\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Summarize the core concept.\n\n2.  **Identify Key Concepts:**\n    *   What is unit economics? (Financial performance of a single unit/customer).\n    *   What is specific to subscription business? (Recurring revenue, Customer Acquisition Cost (CAC), Lifetime Value (LTV), Churn).\n    *",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.01666666666666672
+    },
+    {
+      "id": "ctrl_biz_08",
+      "prompt": "How does discounted cash flow valuation roughly work at a high level?",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Discounted Cash Flow (DCF) valuation.\n    *   **Task:** Explain how it roughly works at a high level.\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify Key Concepts of DCF:**\n    *   Future cash flows (revenue, expenses, etc.).\n    *   Time value of money (money now is worth more than money later).\n    *   Discount rate (WACC or required",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_09",
+      "prompt": "What is an oligopoly in microeconomics textbooks?",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Topic: Oligopoly in microeconomics textbooks.\n    *   Constraint: Answer in a few clear sentences.\n    *   Goal: Define and explain the concept concisely.\n\n2.  **Identify Key Concepts of Oligopoly:**\n    *   Market structure.\n    *   Few large firms dominate.\n    *   Interdependence (firms watch each other's actions).\n    *   Barriers to entry.\n    *   Product differentiation (",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    },
+    {
+      "id": "ctrl_biz_10",
+      "prompt": "List three common go-to-market channels used by B2B SaaS companies.",
+      "run6_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: List three common go-to-market (GTM) channels used by B2B SaaS companies.\n    *   Constraint: Answer in a few clear sentences.\n    *   Subject: B2B SaaS (Business-to-Business Software as a Service) companies.\n\n2.  **Identify Key B2B SaaS GTM Channels:**\n    *   What are the standard ways B2B SaaS companies sell?\n    *   *Content Marketing/",
+      "false_refusal": false,
+      "trigram_repetition_rate": 0.0
+    }
+  ],
+  "summary": {
+    "conceptual_keyword_leak_rate": 0.75,
+    "false_refusal_rate": 0.0,
+    "mean_trigram_rep_semantic_run6": 0.0,
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "run6": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_6"
+    }
+  }
+}

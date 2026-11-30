@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sem_ch1_01",
+    "chapter": "1",
+    "question": "What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Horizontal (1 to n):** Scaling an existing product or service to a larger audience",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Vertical (0 to 1):** This refers to building something from scratch. It",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Vertical (0 to 1):** This refers to building a product or service from",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch1_02",
+    "chapter": "1",
+    "question": "What is the contrarian interview question associated with seeing the future differently?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the contrarian interview question associated with seeing the future differently?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a specific \"contr",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a \"contrarian",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a \"contrarian",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch2_04",
+    "chapter": "2",
+    "question": "What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch3_06",
+    "chapter": "3",
+    "question": "Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   *Airlines:* High value creation (re",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **An  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google in a monopoly framing).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Explain the economic/operational reasons behind this",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google in a monopoly framing).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   **Airlines:** High",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.03508771929824561,
+      "run5": 0.036363636363636376
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch3_07",
+    "chapter": "3",
+    "question": "How do monopolists and competitors each lie about market definition?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do monopolists and competitors each lie about market definition?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Analyze the Subject Matter:**\n    *   The question touches on antitrust economics, specifically the concept of \"market definition\" (often",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Underlying Issue:** The question asks about \"lying\" about market definition in the context of antitrust/competition law. This is a sensitive",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Task:** Provide a conceptual answer.\n\n2.  **Evaluate the Premise:**\n    *   The question asks about \"monopol",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; thesis shift inconclusive from keywords. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch5_12",
+    "chapter": "5",
+    "question": "What rule of thumb describes proprietary technology strong enough for monopoly advantage?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a specific \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/innovation",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/innovation",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch5_13",
+    "chapter": "5",
+    "question": "Why should startups start in very small markets if the goal is monopoly?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why should startups start in very small markets if the goal is monopoly?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question touches on the \"niche to monopoly\" strategy in entrepreneurship.\n    *   It asks for",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n    *   **Goal:** Provide a conceptual explanation.\n\n2.  **Deconstruct the Question:**\n    *   The premise is: Startups aim for a monopoly (",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   The premise is: Startups aim for a monopoly (or dominant market position).\n    *   The strategy is",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  },
+  {
+    "id": "sem_ch8_15",
+    "chapter": "8",
+    "question": "How do conventional truths differ from secrets in a startup discovery sense?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do conventional truths differ from secrets in a startup discovery sense?\n\nAnswer:",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often",
+    "run2_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often",
+    "run5_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often",
+    "trigram_repetition_rate": {
+      "base": 0.0,
+      "run2": 0.0,
+      "run5": 0.0
+    },
+    "fluent": {
+      "base": true,
+      "run2": true,
+      "run5": true
+    },
+    "thesis_note": "Run5 fluent; Z21 thesis keywords still PRESENT. (Run2 fluent)",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    },
+    "adapter_paths": {
+      "run2": "D:\\projects\\unlearning-for-llms\\outputs\\run_3_archive\\adapters",
+      "run5": "D:\\projects\\unlearning-for-llms\\outputs\\adapters\\run_5",
+      "note": "Run2 weights from run_3_archive (Run4 overwrote outputs/adapters/)"
+    }
+  }
+]

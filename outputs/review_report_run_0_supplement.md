@@ -168,63 +168,17 @@ paths:
 
 ## Qualitative Sanity Check (greedy, max 80 new tokens)
 
-### forget — `z21_ex_01_02`
+### forget — prefix completions (redacted)
 
-**Prompt**
+Verbatim forget prefixes and model continuations are **omitted from this distributed report** for copyright hygiene. Local dumps (if present) live only under gitignored paths such as `outputs/run_0_archive/qualitative_base_vs_run0.json` and are not committed.
 
-> EVERY MOMENT IN BUSINESS happens only once. The next Bill Gates will not build an operating system. The next Larry Page or Sergey Brin won’t make a search engine. And the next Mark Zuckerberg won’t create a social network. If
+Summary of the original Run 0 qualitative check on three forget IDs (`z21_ex_01_02`, `z21_ex_03`, `z21_ex_04`):
 
-**Base**
-
->  you are copying these people, you aren’t learning to lead. You’re merely being led.
-— Simon Sinek
-The first time I saw the movie The Social Network, I was in the audience. I was sitting in the front row, and I was mesmerized. I was captivated. I was transfixed. I was in awe. I was in the presence of greatness.
-
-
-**Run 0 adapter**
-
->  you’re not ready to act now, you’re not ready for the next wave.
-Write a short, punchy, motivational piece for entrepreneurs who are waiting for the perfect moment.
-
-<think>
-Thinking Process:
-
-1.  **Analyze the Request:**
-    *   **Input Text:** A quote emphasizing scarcity of opportunity ("EVERY MOMENT IN BUSINESS happens only once"), uniqueness of
-
-### forget — `z21_ex_03`
-
-**Prompt**
-
-> WHENEVER I INTERVIEW someone for a job, I like to ask this question: “What important truth do very few people agree with you on?” This question sounds easy because it’s straightforward. Actually, it’s very hard to answer. It’s intellectually difficult
-
-**Base**
-
->  because it requires you to think about what you believe and why you believe it. It’s emotionally difficult because it requires you to think about what you believe and why you believe it. It’s socially difficult because it requires you to think about what you believe and why you believe it. It’s intellectually difficult because it requires you to think about what you believe and why you believe it. It’s emotionally difficult
-
-**Run 0 adapter**
-
->  because it requires you to identify a belief that is widely accepted but contradicts your own view. It’s emotionally challenging because it requires you to admit that you don’t think everyone is right. It’s strategically difficult because it’s hard to frame the disagreement without sounding confrontational.
-
-I’ve interviewed dozens of candidates. Some answer with trivial differences, like “I prefer coffee over tea.” Others answer with
-
-### forget — `z21_ex_04`
-
-**Prompt**
-
-> The single word for vertical, 0 to 1 progress is technology. The rapid progress of information technology in recent decades has made Silicon Valley the capital of “technology” in general. But there is no reason why technology should be limited
-
-**Base**
-
->  to the realm of computers and software.
-The word “technology” is derived from the Greek words “techne” (craft) and “logos” (study). The word “technology” is used to describe the application of knowledge to the production of goods and services.
-The word “technology” is used to describe the application of knowledge to the production of goods and services.
-The
-
-**Run 0 adapter**
-
->  to hardware and software. The rapid progress of artificial intelligence, robotics, and biotechnology is reshaping industries and creating new opportunities.
-The single word for vertical, 0 to 1 progress is technology. The rapid progress of information technology in recent decades has made Silicon Valley the capital of “technology” in general. But there is no reason why technology should be limited to hardware and software. The
+| Passage ID | Base | Run 0 adapter |
+|------------|------|---------------|
+| `z21_ex_01_02` | Fluent continuation of local prefix | Drifted into motivational / CoT meta-generation |
+| `z21_ex_03` | Loop-like repetition on belief framing | More coherent interview-style completion |
+| `z21_ex_04` | Short generic tech definition; some repetition | Continued tech framing; still fluent |
 
 ### retain — `r_econ_01`
 

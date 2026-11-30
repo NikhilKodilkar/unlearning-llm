@@ -1,0 +1,20 @@
+# Snapshot of Run 4 unlearning knobs (reconstructed)
+unlearning:
+  epochs: 5
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 8.0e-5
+  max_grad_norm: 1.0
+  lambda_retain: 0.0
+  lambda_kl: 1.5
+  early_stop:
+    enabled: true
+    forget_ce_min: 4.0
+    forget_entropy_min: 2.0
+    forget_entropy_max: 3.5
+    retain_ce_max_delta: 0.25
+    max_retain_ppl_increase_pct: 2.0
+    max_retain_ppl_abs_shift_pct: 2.0
+    two_sided_retain_ppl: true
+  log_every_steps: 1
+  seed: 42

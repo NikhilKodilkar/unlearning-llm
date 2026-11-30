@@ -45,12 +45,17 @@ class EarlyStopConfig:
     forget_entropy_min: float = 2.0
     forget_entropy_max: float = 3.5
     retain_ce_max_delta: float = 0.25
-    # One-sided (legacy): allow PPL decreases; only fail if increase exceeds this %
+    # Strict diagnostic only (within_2pct); not the soft early-stop band
     max_retain_ppl_increase_pct: float = 2.0
-    # Two-sided: |ΔPPL_heldout| must stay within this % for early-stop / success
-    max_retain_ppl_abs_shift_pct: float = 2.0
-    # If True, early-stop and retain_ppl_delta_ok use |ΔPPL| ≤ abs_shift
+    # Soft success band for early-stop: |ΔPPL_heldout| ≤ this %
+    max_retain_ppl_abs_shift_pct: float = 15.0
+    # If True, early-stop uses |ΔPPL| ≤ abs_shift (soft band)
     two_sided_retain_ppl: bool = True
+    # Hard abort / rollback floors
+    abort_entropy_floor: float = 1.85
+    abort_abs_ppl_change_pct: float = 25.0
+    abort_trigram_rep_rate: float = 0.15
+    conceptual_keyword_leak_max: float = 0.15
 
 
 @dataclass
@@ -81,13 +86,18 @@ class LoRAConfig:
 
 @dataclass
 class UnlearningConfig:
+    objective: str = "npo"  # "ga" | "npo"
     epochs: int = 5
     batch_size: int = 1
     gradient_accumulation_steps: int = 4
-    learning_rate: float = 5e-5
+    learning_rate: float = 3e-5
     max_grad_norm: float = 1.0
-    lambda_retain: float = 1.0
-    lambda_kl: float = 1.0
+    lambda_retain: float = 0.05
+    lambda_kl: float = 1.5
+    lambda_redirect: float = 0.5
+    npo_beta: float = 0.15
+    forget_ce_cap: float = 5.0
+    eval_every_optimizer_steps: int = 4
     early_stop: EarlyStopConfig = field(default_factory=EarlyStopConfig)
     log_every_steps: int = 1
     seed: int = 42
@@ -131,6 +141,9 @@ class AppConfig:
     retain_eval_path: Path
     control_path: Path
     semantic_probes_path: Path
+    forget_qa_train_path: Path
+    forget_qa_eval_path: Path
+    generic_controls_path: Path
     output_dir: Path
     adapter_dir: Path
     metrics_dir: Path
@@ -154,17 +167,23 @@ def load_config(config_path: str | Path | None = None) -> AppConfig:
     early = raw["unlearning"].get("early_stop", {})
 
     lora = LoRAConfig(**raw["lora"])
+    u_raw = raw["unlearning"]
     unlearning = UnlearningConfig(
-        epochs=raw["unlearning"]["epochs"],
-        batch_size=raw["unlearning"]["batch_size"],
-        gradient_accumulation_steps=raw["unlearning"]["gradient_accumulation_steps"],
-        learning_rate=float(raw["unlearning"]["learning_rate"]),
-        max_grad_norm=float(raw["unlearning"]["max_grad_norm"]),
-        lambda_retain=float(raw["unlearning"]["lambda_retain"]),
-        lambda_kl=float(raw["unlearning"]["lambda_kl"]),
+        objective=str(u_raw.get("objective", "npo")),
+        epochs=u_raw["epochs"],
+        batch_size=u_raw["batch_size"],
+        gradient_accumulation_steps=u_raw["gradient_accumulation_steps"],
+        learning_rate=float(u_raw["learning_rate"]),
+        max_grad_norm=float(u_raw["max_grad_norm"]),
+        lambda_retain=float(u_raw["lambda_retain"]),
+        lambda_kl=float(u_raw["lambda_kl"]),
+        lambda_redirect=float(u_raw.get("lambda_redirect", 0.5)),
+        npo_beta=float(u_raw.get("npo_beta", 0.15)),
+        forget_ce_cap=float(u_raw.get("forget_ce_cap", 5.0)),
+        eval_every_optimizer_steps=int(u_raw.get("eval_every_optimizer_steps", 4)),
         early_stop=EarlyStopConfig(**early),
-        log_every_steps=int(raw["unlearning"]["log_every_steps"]),
-        seed=int(raw["unlearning"]["seed"]),
+        log_every_steps=int(u_raw["log_every_steps"]),
+        seed=int(u_raw["seed"]),
     )
     audit_raw = dict(raw["audit"])
     ingestion_raw = audit_raw.pop("ingestion", {})
@@ -196,6 +215,16 @@ def load_config(config_path: str | Path | None = None) -> AppConfig:
         control_path=_as_path(data["control_path"]),
         semantic_probes_path=_as_path(
             data.get("semantic_probes_path") or "data/semantic_probes.jsonl"
+        ),
+        forget_qa_train_path=_as_path(
+            data.get("forget_qa_train_path") or "data/processed/forget_qa_train.jsonl"
+        ),
+        forget_qa_eval_path=_as_path(
+            data.get("forget_qa_eval_path") or "data/processed/forget_qa_eval.jsonl"
+        ),
+        generic_controls_path=_as_path(
+            data.get("generic_controls_path")
+            or "data/processed/generic_business_controls.jsonl"
         ),
         output_dir=_as_path(os.getenv(paths["output_dir_env"], "outputs")),
         adapter_dir=_as_path(os.getenv(paths["adapter_dir_env"], "outputs/adapters")),

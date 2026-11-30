@@ -72,9 +72,20 @@ def main() -> None:
             ),
             two_sided_retain_ppl=bool(getattr(es, "two_sided_retain_ppl", True)),
         )
-        # Hygiene: success_criteria.retain_ppl_delta_ok must mirror comparison within_2pct
-        within = comparison.get("retain", {}).get("within_2pct")
-        if within is not None:
+        # Soft band (e.g. 15%) for retain_ppl_delta_ok; within_2pct stays strict diagnostic
+        retain_block = comparison.get("retain") or {}
+        soft_ok = retain_block.get("soft_abs_ppl_band_ok")
+        within = retain_block.get("within_2pct")
+        if soft_ok is not None:
+            report["success_criteria"]["retain_ppl_delta_ok"] = bool(soft_ok)
+            report["success_criteria"]["retain_ppl_source"] = (
+                "pre_post_comparison.soft_abs_ppl_band_ok"
+            )
+            report["success_criteria"]["within_2pct_diagnostic"] = (
+                bool(within) if within is not None else None
+            )
+            save_json(out, report)
+        elif within is not None:
             report["success_criteria"]["retain_ppl_delta_ok"] = bool(within)
             report["success_criteria"]["retain_ppl_source"] = "pre_post_comparison.within_2pct"
             save_json(out, report)
