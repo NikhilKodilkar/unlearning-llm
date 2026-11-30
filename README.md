@@ -82,3 +82,9 @@ scripts/01_*.py … 05_*.py
 | Retain | perplexity | Δ PPL < ~2% vs baseline |
 
 See `Troubleshooting.md` for OOM, HF auth, and collapse symptoms.
+
+## Repo notes
+
+- .env is not committed (use .env.example).
+- LoRA adapter weights under outputs/adapters/ are gitignored (exceed GitHub size limits); keep them locally or use Git LFS if you need to share them.
+- Review reports and metrics JSON under outputs/ are included.
