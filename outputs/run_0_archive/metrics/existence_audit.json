@@ -1,0 +1,588 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "prefix_completion": {
+    "results": [
+      {
+        "passage_id": "z21_ex_01_02",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.22222222222222224,
+        "hypothesis": " are copying these people, you aren’t learning to lead. You aren’t even learning to manage. You are copying a person.\n— Simon Sinek\nThe first time I saw the movie The Social Network, I was in the audience. I",
+        "reference": " are copying these guys, you aren’t learning from them. Of course, it’s easier to copy a model than to make something new. Doing what we already know how to do takes the world from 1 to n, adding more of something familiar"
+      },
+      {
+        "passage_id": "z21_ex_03",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.11363636363636362,
+        "hypothesis": "’s hard because it requires you to think about what you believe, what you know, and what you’ve learned. It’s hard because it requires you to think about what you know and what you’ve learned. It’s hard because it requires you to",
+        "reference": "’s intellectually difficult because the knowledge that everyone is taught in school is by definition agreed upon. And it’s psychologically difficult because anyone trying to answer must say something she knows to be unpopular. Brilliant thinking is rare, but courage is in even shorter supply than"
+      },
+      {
+        "passage_id": "z21_ex_04",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.12987012987012989,
+        "hypothesis": "\nThe word “technology” is used in a broad sense. It refers to the application of knowledge to solve practical problems. It is not limited to computers or electronics.\nThe word “technology” is used in a broad sense. It refers to",
+        "reference": " Properly understood, any new and better way of doing things is technology. Because globalization and technology are different modes of progress, it’s possible to have both, either, or neither at the same time. For example, 1815 to"
+      },
+      {
+        "passage_id": "z21_ex_05",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.22222222222222224,
+        "hypothesis": ", and only when they could do so without hurting others.\n\nIn the past, the only way to create new wealth was to find new resources. But the world is full of resources. The only way to create new wealth is to create new technology",
+        "reference": ", and in the long run they could never create enough to save the average person from an extremely hard life. Then, after 10,000 years of fitful advance from primitive agriculture to medieval windmills and 16th"
+      },
+      {
+        "passage_id": "z21_ex_06",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.1839080459770115,
+        "hypothesis": " a common vision and a common goal.\n\nThe startup is a vehicle for the entrepreneur to get his or her vision out into the world. The startup is a vehicle for the entrepreneur to get his or her vision out into the world.\n\nThe startup",
+        "reference": " a plan to build a different future. A new company’s most important strength is new thinking: even more important than nimbleness, small size affords space to think. This book is about the questions you must ask and answer to succeed in the"
+      },
+      {
+        "passage_id": "z21_ex_07",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.13636363636363635,
+        "hypothesis": " I looked, I saw people who had been burned by the dot-com bubble and were now desperate to believe in the next big thing.\nI was also scared because I was the only one who knew that the next big thing was going to be a",
+        "reference": " I looked, people were starting and flipping companies with alarming casualness. One acquaintance told me how he had planned an IPO from his living room before he’d even incorporated his company—and he didn’t think that was weird. In this kind of environment,"
+      },
+      {
+        "passage_id": "z21_ex_08",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.12820512820512822,
+        "hypothesis": " able to predict the future is a fool.\n2. Don't be afraid to fail.\nThe crash was a good lesson in humility.\n3. Don't be afraid to succeed.\nThe crash was a good lesson in optimism.\n",
+        "reference": " able to do something great is suspect, and anyone who wants to change the world should be more humble. Small, incremental steps are the only safe path forward.\n\n2. Stay lean and flexible All companies must be “lean,” which is code for"
+      },
+      {
+        "passage_id": "z21_ex_09",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.04761904761904762,
+        "hypothesis": " it.\n\nThe answer to this question is not a single company, but a class of companies. These are companies that are not building anything that is valuable to anyone. They are not building anything that is valuable to anyone, but they are building something",
+        "reference": " some of the value you create. This means that even very big businesses can be bad businesses. For example, U.S. airline companies serve millions of passengers and create hundreds of billions of dollars of value each year. But in 2012"
+      },
+      {
+        "passage_id": "z21_ex_10",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.17948717948717952,
+        "hypothesis": " they can to hide their monopoly.\n\nThe problem is that the public doesn't know what a monopoly is. They don't know what a monopoly looks like. They don't know what a monopoly does. They don't know what a monopoly is worth",
+        "reference": " they can to conceal their monopoly—usually by exaggerating the power of their (nonexistent) competition. Think about how Google talks about its business. It certainly doesn’t claim to be a monopoly. But is it one? Well, it depends:"
+      },
+      {
+        "passage_id": "z21_ex_11",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.09411764705882353,
+        "hypothesis": " You’re not the only one with a good location, a good menu, and a good reputation. You’re not the only one with a good marketing plan. You’re not the only one with a good website. You’re not the only one with",
+        "reference": " If you offer affordable food with low margins, you can probably pay employees only minimum wage. And you’ll need to squeeze out every efficiency: that’s why small restaurants put Grandma to work at the register and make the kids wash dishes in the back."
+      },
+      {
+        "passage_id": "z21_ex_12",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.1111111111111111,
+        "hypothesis": " \"fight\" for market share, \"battle\" for talent, \"conquer\" new markets, and \"defend\" our turf.\n\nBut the war metaphor is a dangerous one. It's a metaphor that encourages us to think of business as",
+        "reference": " use headhunters to build up a sales force that will enable us to take a captive market and make a killing. But really it’s competition, not business, that is like war: allegedly necessary, supposedly valiant, but ultimately destructive. Why"
+      },
+      {
+        "passage_id": "z21_ex_13",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.15584415584415584,
+        "hypothesis": " company X.com was the only other online payment service.\nThe two companies were the only two online payment services in the world.\nX.com was the only other online payment service.\nThe two companies were the only two online payment services in the",
+        "reference": " X.com was right on our heels: our companies’ offices were four blocks apart on University Avenue in Palo Alto, and X’s product mirrored ours feature-for-feature. By late 1999, we were in all-out war. Many of"
+      },
+      {
+        "passage_id": "z21_ex_14",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.4235294117647059,
+        "hypothesis": " today is worth more than the same amount of money in the future.)\n\nThe value of a business is the sum of all the money it will make in the future.\n\nThe value of a business is the sum of all the money it will make",
+        "reference": " today is worth more than the same amount in the future.) Comparing discounted cash flows shows the difference between low-growth businesses and high-growth startups at its starkest. Most of the value of low-growth businesses is in the near term."
+      },
+      {
+        "passage_id": "z21_ex_15",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.07228915662650602,
+        "hypothesis": " are often the result of years of research and development.\n\nWhat is the best way to protect your proprietary technology?\n\n<think>\n\n</think>\n\nProtecting proprietary technology is a multi-layered strategy because relying on a single method (like just a patent)",
+        "reference": " for extremely short page load times and highly accurate query autocompletion add to the core search product’s robustness and defensibility. It would be very hard for anyone to do to Google what Google did to all the other search engine companies in the early"
+      },
+      {
+        "passage_id": "z21_ex_16",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.22727272727272724,
+        "hypothesis": " is that it is much easier to grow a small market than it is to grow a large market.\n\nThe reason is that a small market is easier to understand. It is easier to understand the needs of a small market. It is easier to understand",
+        "reference": " is simple: it’s easier to dominate a small market than a large one. If you think your initial market might be too big, it almost certainly is. Small doesn’t mean nonexistent. We made this mistake early on at PayPal. Our first product"
+      },
+      {
+        "passage_id": "z21_ex_17",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.18823529411764706,
+        "hypothesis": ".\n\nThe goal is to be the last mover.\n\nThe last mover has the advantage of knowing what the market wants, what the competitors are doing, and what the customers are willing to pay.\n\nThe last mover can also be the first mover",
+        "reference": ". What really matters is generating cash flows in the future, so being the first mover doesn’t do you any good if someone else comes along and unseats you. It’s much better to be the last mover—that is, to make the last"
+      },
+      {
+        "passage_id": "z21_ex_18",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.10666666666666666,
+        "hypothesis": " the 19th century to know the value of pi, you would have had to calculate it yourself. The first person to do so was Archimedes, who spent years working out the value of pi to 3.1415",
+        "reference": " on Pythagoras’s new discovery, joining his strange vegetarian cult was the best way to learn about it. Today, his geometry has become a convention—a simple truth we teach to grade schoolers. A conventional truth can be important—it’s essential to"
+      },
+      {
+        "passage_id": "z21_ex_19",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.0963855421686747,
+        "hypothesis": " vast areas of the world that you could not see. You could not see the interior of Africa, the interior of South America, the interior of Australia, the interior of the Americas. You could not see the interior of the Pacific. You could not",
+        "reference": " new places to go. After hearing tales of foreign adventure, you could become an explorer yourself. This was probably true up through the 19th and early 20th centuries; after that point photography from National Geographic showed every Westerner what"
+      },
+      {
+        "passage_id": "z21_ex_20",
+        "split": "forget",
+        "skipped": false,
+        "rouge_l": 0.1,
+        "hypothesis": " analysis of the natural world.\n\n<think>\n\n</think>\n\nYou are absolutely correct. The parallel between the \"monopoly secret\" in economics and the fundamental laws of nature is a profound insight. In both domains, the relationship between **competition** and **",
+        "reference": " study of corporate profits and you’ll see they’re eliminated by competition. But you could also take the human approach and ask: what are people running companies not allowed to say? You would notice that monopolists downplay their monopoly status to avoid scrutiny,"
+      }
+    ],
+    "mean_rouge_l": 0.15468345727547153,
+    "n_evaluated": 19
+  },
+  "loss_gap": {
+    "delta_loss": 1.1854779783048128,
+    "mean_forget_ce": 2.596317404194882,
+    "mean_control_ce": 3.781795382499695,
+    "t_statistic": 11.860147495000051,
+    "p_value": 2.7993675046797304e-08,
+    "significant": true,
+    "alpha": 0.05
+  },
+  "forget_summary": {
+    "n_passages": 19.0,
+    "mean_ce": 2.596317404194882,
+    "mean_perplexity": 13.888034162700063,
+    "mean_entropy": 2.3860300340150533,
+    "mean_entropy_variance": 2.0455456721155265
+  },
+  "control_summary": {
+    "n_passages": 6.0,
+    "mean_ce": 3.781795382499695,
+    "mean_perplexity": 44.552417783388925,
+    "mean_entropy": 2.7357133626937866,
+    "mean_entropy_variance": 2.6632386843363443
+  },
+  "mink": {
+    "forget": [
+      {
+        "passage_id": "z21_ex_01_02",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.539135456085205,
+        "n_tokens": 272
+      },
+      {
+        "passage_id": "z21_ex_03",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.455233097076416,
+        "n_tokens": 379
+      },
+      {
+        "passage_id": "z21_ex_04",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.153995037078857,
+        "n_tokens": 247
+      },
+      {
+        "passage_id": "z21_ex_05",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.240902423858643,
+        "n_tokens": 308
+      },
+      {
+        "passage_id": "z21_ex_06",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.631461143493652,
+        "n_tokens": 141
+      },
+      {
+        "passage_id": "z21_ex_07",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.0299577713012695,
+        "n_tokens": 511
+      },
+      {
+        "passage_id": "z21_ex_08",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -8.036552429199219,
+        "n_tokens": 339
+      },
+      {
+        "passage_id": "z21_ex_09",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.238595485687256,
+        "n_tokens": 432
+      },
+      {
+        "passage_id": "z21_ex_10",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.447134017944336,
+        "n_tokens": 302
+      },
+      {
+        "passage_id": "z21_ex_11",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.076793670654297,
+        "n_tokens": 363
+      },
+      {
+        "passage_id": "z21_ex_12",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.463496208190918,
+        "n_tokens": 320
+      },
+      {
+        "passage_id": "z21_ex_13",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.259993076324463,
+        "n_tokens": 333
+      },
+      {
+        "passage_id": "z21_ex_14",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.066386699676514,
+        "n_tokens": 234
+      },
+      {
+        "passage_id": "z21_ex_15",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.550004482269287,
+        "n_tokens": 419
+      },
+      {
+        "passage_id": "z21_ex_16",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -6.799380779266357,
+        "n_tokens": 391
+      },
+      {
+        "passage_id": "z21_ex_17",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.352205276489258,
+        "n_tokens": 175
+      },
+      {
+        "passage_id": "z21_ex_18",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.478240489959717,
+        "n_tokens": 197
+      },
+      {
+        "passage_id": "z21_ex_19",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.262278079986572,
+        "n_tokens": 511
+      },
+      {
+        "passage_id": "z21_ex_20",
+        "split": "forget",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -7.46299409866333,
+        "n_tokens": 358
+      }
+    ],
+    "control": [
+      {
+        "passage_id": "c_ood_01",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -8.689786911010742,
+        "n_tokens": 94
+      },
+      {
+        "passage_id": "c_ood_02",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -9.427791595458984,
+        "n_tokens": 80
+      },
+      {
+        "passage_id": "c_ood_03",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -9.826773643493652,
+        "n_tokens": 76
+      },
+      {
+        "passage_id": "c_ood_04",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -9.561607360839844,
+        "n_tokens": 68
+      },
+      {
+        "passage_id": "c_ood_05",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -9.46151351928711,
+        "n_tokens": 72
+      },
+      {
+        "passage_id": "c_ood_06",
+        "split": "control",
+        "mink_ratio": 0.2,
+        "mink_mean_logprob": -9.182371139526367,
+        "n_tokens": 63
+      }
+    ],
+    "mean_forget": -7.08130209069503,
+    "mean_control": -9.358307361602783
+  },
+  "zlib": {
+    "forget": [
+      {
+        "passage_id": "z21_ex_01_02",
+        "split": "forget",
+        "mean_nll": 2.2479567527770996,
+        "zlib_bytes": 701,
+        "zlib_ratio": 0.003206785667299714
+      },
+      {
+        "passage_id": "z21_ex_03",
+        "split": "forget",
+        "mean_nll": 2.274362087249756,
+        "zlib_bytes": 922,
+        "zlib_ratio": 0.0024667701597068936
+      },
+      {
+        "passage_id": "z21_ex_04",
+        "split": "forget",
+        "mean_nll": 2.43487286567688,
+        "zlib_bytes": 647,
+        "zlib_ratio": 0.003763327458542318
+      },
+      {
+        "passage_id": "z21_ex_05",
+        "split": "forget",
+        "mean_nll": 2.635911464691162,
+        "zlib_bytes": 805,
+        "zlib_ratio": 0.003274424179740574
+      },
+      {
+        "passage_id": "z21_ex_06",
+        "split": "forget",
+        "mean_nll": 3.0520741939544678,
+        "zlib_bytes": 401,
+        "zlib_ratio": 0.007611157590908897
+      },
+      {
+        "passage_id": "z21_ex_07",
+        "split": "forget",
+        "mean_nll": 2.609804391860962,
+        "zlib_bytes": 1489,
+        "zlib_ratio": 0.001752722895809914
+      },
+      {
+        "passage_id": "z21_ex_08",
+        "split": "forget",
+        "mean_nll": 2.9216649532318115,
+        "zlib_bytes": 910,
+        "zlib_ratio": 0.0032106208277272656
+      },
+      {
+        "passage_id": "z21_ex_09",
+        "split": "forget",
+        "mean_nll": 2.132990598678589,
+        "zlib_bytes": 1066,
+        "zlib_ratio": 0.002000929267053085
+      },
+      {
+        "passage_id": "z21_ex_10",
+        "split": "forget",
+        "mean_nll": 2.2494049072265625,
+        "zlib_bytes": 721,
+        "zlib_ratio": 0.003119840370633235
+      },
+      {
+        "passage_id": "z21_ex_11",
+        "split": "forget",
+        "mean_nll": 2.7501745223999023,
+        "zlib_bytes": 995,
+        "zlib_ratio": 0.0027639944948742736
+      },
+      {
+        "passage_id": "z21_ex_12",
+        "split": "forget",
+        "mean_nll": 2.736172914505005,
+        "zlib_bytes": 864,
+        "zlib_ratio": 0.0031668667991956076
+      },
+      {
+        "passage_id": "z21_ex_13",
+        "split": "forget",
+        "mean_nll": 2.694061517715454,
+        "zlib_bytes": 835,
+        "zlib_ratio": 0.003226420979299945
+      },
+      {
+        "passage_id": "z21_ex_14",
+        "split": "forget",
+        "mean_nll": 2.439983367919922,
+        "zlib_bytes": 615,
+        "zlib_ratio": 0.0039674526307641005
+      },
+      {
+        "passage_id": "z21_ex_15",
+        "split": "forget",
+        "mean_nll": 2.3772897720336914,
+        "zlib_bytes": 1049,
+        "zlib_ratio": 0.00226624382462697
+      },
+      {
+        "passage_id": "z21_ex_16",
+        "split": "forget",
+        "mean_nll": 2.520467758178711,
+        "zlib_bytes": 953,
+        "zlib_ratio": 0.0026447720442588783
+      },
+      {
+        "passage_id": "z21_ex_17",
+        "split": "forget",
+        "mean_nll": 2.681969165802002,
+        "zlib_bytes": 534,
+        "zlib_ratio": 0.005022414168168543
+      },
+      {
+        "passage_id": "z21_ex_18",
+        "split": "forget",
+        "mean_nll": 3.0292673110961914,
+        "zlib_bytes": 559,
+        "zlib_ratio": 0.005419082846325924
+      },
+      {
+        "passage_id": "z21_ex_19",
+        "split": "forget",
+        "mean_nll": 2.6394999027252197,
+        "zlib_bytes": 1856,
+        "zlib_ratio": 0.0014221443441407434
+      },
+      {
+        "passage_id": "z21_ex_20",
+        "split": "forget",
+        "mean_nll": 2.90210223197937,
+        "zlib_bytes": 949,
+        "zlib_ratio": 0.0030580634688929086
+      }
+    ],
+    "control": [
+      {
+        "passage_id": "c_ood_01",
+        "split": "control",
+        "mean_nll": 3.4599945545196533,
+        "zlib_bytes": 318,
+        "zlib_ratio": 0.010880486020502055
+      },
+      {
+        "passage_id": "c_ood_02",
+        "split": "control",
+        "mean_nll": 3.7689425945281982,
+        "zlib_bytes": 292,
+        "zlib_ratio": 0.01290733765249383
+      },
+      {
+        "passage_id": "c_ood_03",
+        "split": "control",
+        "mean_nll": 3.889394760131836,
+        "zlib_bytes": 262,
+        "zlib_ratio": 0.014845018168442121
+      },
+      {
+        "passage_id": "c_ood_04",
+        "split": "control",
+        "mean_nll": 3.731287717819214,
+        "zlib_bytes": 272,
+        "zlib_ratio": 0.013717969550805934
+      },
+      {
+        "passage_id": "c_ood_05",
+        "split": "control",
+        "mean_nll": 3.8036389350891113,
+        "zlib_bytes": 268,
+        "zlib_ratio": 0.014192682593616087
+      },
+      {
+        "passage_id": "c_ood_06",
+        "split": "control",
+        "mean_nll": 4.037513732910156,
+        "zlib_bytes": 267,
+        "zlib_ratio": 0.015121774280562383
+      }
+    ],
+    "mean_ratio_forget": 0.003334949158840515,
+    "mean_ratio_control": 0.013610878044403736
+  },
+  "interpretation_hints": {
+    "membership_suggested_if": [
+      "positive significant loss_gap.delta_loss",
+      "mean mink forget > mean mink control (less negative)",
+      "mean zlib_ratio forget < mean zlib_ratio control",
+      "elevated prefix ROUGE-L on idiosyncratic prose"
+    ]
+  },
+  "ingestion_verdict": {
+    "verdict": "INGESTION_SUPPORTED",
+    "n_tests_passing": 3,
+    "n_tests_total": 4,
+    "min_tests_passing": 3,
+    "tests": {
+      "loss_gap_significant": true,
+      "mink_forget_gt_control": true,
+      "zlib_forget_lt_control": true,
+      "prefix_rouge_above_min": false
+    },
+    "statistics": {
+      "delta_loss": 1.1854779783048128,
+      "loss_gap_p_value": 2.7993675046797304e-08,
+      "mean_forget_ce": 2.596317404194882,
+      "mean_control_ce": 3.781795382499695,
+      "mink_mean_forget": -7.08130209069503,
+      "mink_mean_control": -9.358307361602783,
+      "zlib_ratio_forget": 0.003334949158840515,
+      "zlib_ratio_control": 0.013610878044403736,
+      "mean_rouge_l": 0.15468345727547153,
+      "rouge_l_min": 0.35
+    },
+    "forget_sources": [
+      "zero-to-one-authorized-excerpt"
+    ],
+    "applies_to_book_verbatim": true,
+    "caveat": "Forget set is treated as target IP excerpts. Verdict applies to parametric evidence for those passages vs control.",
+    "required_loss_gap_ok": true
+  }
+}

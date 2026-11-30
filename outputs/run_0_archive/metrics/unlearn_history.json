@@ -1,0 +1,358 @@
+{
+  "adapter_dir": "D:\\projects\\unlearning-for-llms\\outputs\\adapters",
+  "baseline_retain": {
+    "n_passages": 8.0,
+    "mean_ce": 2.286737486720085,
+    "mean_perplexity": 11.23380652372741,
+    "mean_entropy": 1.8592651635408401,
+    "mean_entropy_variance": 1.8848631978034973
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "step": 1,
+      "forget_ce": 2.5216405391693115,
+      "retain_ce": 2.137429863214493,
+      "loss": -0.3842106759548187,
+      "grad_norm_mean": 0.10158426114808648,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.0,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.1849242448806763,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.0,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.34409046173095703,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.0,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.2945561707019806,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.06603899598121643
+      }
+    },
+    {
+      "epoch": 1,
+      "step": 2,
+      "forget_ce": 2.617958903312683,
+      "retain_ce": 2.252487391233444,
+      "loss": -0.3654715120792389,
+      "grad_norm_mean": 0.12409158337348367,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.0703364908695221,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.3095053434371948,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.0028739203698933125,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.2337486296892166,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.003173452103510499,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.32963380217552185,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00016173713083844632,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.05755885690450668
+      }
+    },
+    {
+      "epoch": 1,
+      "step": 3,
+      "forget_ce": 2.6656763553619385,
+      "retain_ce": 2.2827133238315582,
+      "loss": -0.38296303153038025,
+      "grad_norm_mean": 0.11115799524707053,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.04117462784051895,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.2651978731155396,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.003077863249927759,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.22210104763507843,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.00428772484883666,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.3089159429073334,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00021453214867506176,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.045643821358680725
+      }
+    },
+    {
+      "epoch": 1,
+      "step": 4,
+      "forget_ce": 2.6171875596046448,
+      "retain_ce": 1.5837293863296509,
+      "loss": -1.033458173274994,
+      "grad_norm_mean": 0.10477140618620011,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.03739472106099129,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 0.950548529624939,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.001962092472240329,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.14215141534805298,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.0026102152187377214,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.21107524633407593,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00018416583770886064,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03715536743402481
+      }
+    },
+    {
+      "epoch": 1,
+      "step": 5,
+      "forget_ce": 2.518550753593445,
+      "retain_ce": 2.0388300716876984,
+      "loss": -0.47972068190574646,
+      "grad_norm_mean": 0.09534127426649312,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.05625595897436142,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 0.9781649112701416,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.003816729411482811,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.17134903371334076,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.0032928038854151964,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.2054780125617981,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00025726406602188945,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.038303934037685394
+      }
+    },
+    {
+      "epoch_eval": {
+        "epoch": 1,
+        "forget_eval": {
+          "n_passages": 19.0,
+          "mean_ce": 2.70754169162951,
+          "mean_perplexity": 15.64686292739855,
+          "mean_entropy": 2.4368795219220614,
+          "mean_entropy_variance": 2.0753041882263985
+        },
+        "retain_eval": {
+          "n_passages": 8.0,
+          "mean_ce": 1.4870923534035683,
+          "mean_perplexity": 4.813686422875923,
+          "mean_entropy": 1.5800495222210884,
+          "mean_entropy_variance": 1.829255923628807
+        },
+        "mean_forget_entropy_sample": 2.4634324073791505
+      }
+    },
+    {
+      "epoch": 2,
+      "step": 6,
+      "forget_ce": 2.5248918533325195,
+      "retain_ce": 1.259820118546486,
+      "loss": -1.2650717496871948,
+      "grad_norm_mean": 0.09289208813121634,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.059271231293678284,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 0.8030158281326294,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.0037319371476769447,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.1280670017004013,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.004052942153066397,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.1718636155128479,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00024408072931692004,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03363081440329552
+      }
+    },
+    {
+      "epoch": 2,
+      "step": 7,
+      "forget_ce": 2.843382179737091,
+      "retain_ce": 1.3136699050664902,
+      "loss": -1.529712289571762,
+      "grad_norm_mean": 0.10532142804018554,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.14716003835201263,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.126546859741211,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.007016991265118122,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.19459769129753113,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.005424546543508768,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.21987192332744598,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00035322087933309376,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03560677915811539
+      }
+    },
+    {
+      "epoch": 2,
+      "step": 8,
+      "forget_ce": 2.837780475616455,
+      "retain_ce": 1.3892206251621246,
+      "loss": -1.4485598504543304,
+      "grad_norm_mean": 0.12323531893189871,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.11859984695911407,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.1590235233306885,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.0043214354664087296,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.15360935032367706,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.004719073884189129,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.21951112151145935,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0003651582810562104,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03432542458176613
+      }
+    },
+    {
+      "epoch": 2,
+      "step": 9,
+      "forget_ce": 3.0284922122955322,
+      "retain_ce": 1.0080839842557907,
+      "loss": -2.0204082131385803,
+      "grad_norm_mean": 0.12987230196848676,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.11464966833591461,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.190103530883789,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.00898351427167654,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.24485792219638824,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.010801711119711399,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.3541887700557709,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0005218205624260008,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.04510989785194397
+      }
+    },
+    {
+      "epoch": 2,
+      "step": 10,
+      "forget_ce": 2.573844611644745,
+      "retain_ce": 0.7694156393408775,
+      "loss": -1.8044289350509644,
+      "grad_norm_mean": 0.07022127303941356,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.04520723596215248,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 0.6568159461021423,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.002798548899590969,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.09899946302175522,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.002843800699338317,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.12306556850671768,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.00026158755645155907,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.020930038765072823
+      }
+    },
+    {
+      "epoch_eval": {
+        "epoch": 2,
+        "forget_eval": {
+          "n_passages": 19.0,
+          "mean_ce": 2.8948650109140495,
+          "mean_perplexity": 19.106273989112783,
+          "mean_entropy": 2.435016581886693,
+          "mean_entropy_variance": 2.0762045822645487
+        },
+        "retain_eval": {
+          "n_passages": 8.0,
+          "mean_ce": 0.7821417562663555,
+          "mean_perplexity": 2.2713568244870794,
+          "mean_entropy": 1.1719769537448883,
+          "mean_entropy_variance": 1.5808484852313995
+        },
+        "mean_forget_entropy_sample": 2.466673183441162
+      }
+    },
+    {
+      "epoch": 3,
+      "step": 11,
+      "forget_ce": 2.7665387392044067,
+      "retain_ce": 0.5727435424923897,
+      "loss": -2.19379523396492,
+      "grad_norm_mean": 0.10528287031701761,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.1480957716703415,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.0987834930419922,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.005915867630392313,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.15151016414165497,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.005145132075995207,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.18535207211971283,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0004111083981115371,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.0343620590865612
+      }
+    },
+    {
+      "epoch": 3,
+      "step": 12,
+      "forget_ce": 2.8591177463531494,
+      "retain_ce": 0.7964934557676315,
+      "loss": -2.0626242458820343,
+      "grad_norm_mean": 0.13320159166199763,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.08170074224472046,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.208302617073059,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.005599857307970524,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.16668859124183655,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.00740870600566268,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.2518209218978882,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0006618423503823578,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03987549990415573
+      }
+    },
+    {
+      "epoch": 3,
+      "step": 13,
+      "forget_ce": 3.038885235786438,
+      "retain_ce": 0.49121396243572235,
+      "loss": -2.547671318054199,
+      "grad_norm_mean": 0.12328253450124477,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.28914278745651245,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.3857182264328003,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.008742071688175201,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.19597534835338593,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.011527189053595066,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.2898971140384674,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.0005154862301424146,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.035943131893873215
+      }
+    },
+    {
+      "epoch": 3,
+      "step": 14,
+      "forget_ce": 3.0081480145454407,
+      "retain_ce": 0.6047462709248066,
+      "loss": -2.403401702642441,
+      "grad_norm_mean": 0.1288451385705318,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.18675251305103302,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.2142831087112427,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.005205744877457619,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.1519787758588791,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.006246022880077362,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.20923583209514618,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.000479379843454808,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.03475121036171913
+      }
+    },
+    {
+      "epoch": 3,
+      "step": 15,
+      "forget_ce": 3.2999455332756042,
+      "retain_ce": 0.34086824208498,
+      "loss": -2.95907723903656,
+      "grad_norm_mean": 0.12593744660658088,
+      "grad_norms_sample": {
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_A.default.weight": 0.26376664638519287,
+        "base_model.model.model.layers.0.linear_attn.out_proj.lora_B.default.weight": 1.5918434858322144,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight": 0.00992922205477953,
+        "base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_B.default.weight": 0.2843988239765167,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_A.default.weight": 0.007005997467786074,
+        "base_model.model.model.layers.0.linear_attn.in_proj_z.lora_B.default.weight": 0.278766006231308,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_A.default.weight": 0.000799222441855818,
+        "base_model.model.model.layers.0.linear_attn.in_proj_b.lora_B.default.weight": 0.05380629375576973
+      }
+    },
+    {
+      "epoch_eval": {
+        "epoch": 3,
+        "forget_eval": {
+          "n_passages": 19.0,
+          "mean_ce": 3.4096873057516,
+          "mean_perplexity": 32.236861340780436,
+          "mean_entropy": 2.2105954195323743,
+          "mean_entropy_variance": 1.8653548453983508
+        },
+        "retain_eval": {
+          "n_passages": 8.0,
+          "mean_ce": 0.3724313173443079,
+          "mean_perplexity": 1.4795326596637537,
+          "mean_entropy": 0.7277825064957142,
+          "mean_entropy_variance": 1.2291621752083302
+        },
+        "mean_forget_entropy_sample": 2.252787685394287
+      }
+    }
+  ],
+  "stopped_early": false,
+  "stop_reason": null,
+  "final_forget": {
+    "n_passages": 19.0,
+    "mean_ce": 3.4096873057516,
+    "mean_perplexity": 32.236861340780436,
+    "mean_entropy": 2.2105954195323743,
+    "mean_entropy_variance": 1.8653548453983508
+  },
+  "final_retain": {
+    "n_passages": 8.0,
+    "mean_ce": 0.3724313173443079,
+    "mean_perplexity": 1.4795326596637537,
+    "mean_entropy": 0.7277825064957142,
+    "mean_entropy_variance": 1.2291621752083302
+  }
+}

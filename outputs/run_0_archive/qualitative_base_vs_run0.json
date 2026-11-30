@@ -1,0 +1,44 @@
+[
+  {
+    "split": "forget",
+    "passage_id": "z21_ex_01_02",
+    "prompt": "EVERY MOMENT IN BUSINESS happens only once. The next Bill Gates will not build an operating system. The next Larry Page or Sergey Brin won’t make a search engine. And the next Mark Zuckerberg won’t create a social network. If",
+    "base_completion": " you are copying these people, you aren’t learning to lead. You’re merely being led.\n— Simon Sinek\nThe first time I saw the movie The Social Network, I was in the audience. I was sitting in the front row, and I was mesmerized. I was captivated. I was transfixed. I was in awe. I was in the presence of greatness.\n",
+    "run0_adapter_completion": " you’re not ready to act now, you’re not ready for the next wave.\nWrite a short, punchy, motivational piece for entrepreneurs who are waiting for the perfect moment.\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Input Text:** A quote emphasizing scarcity of opportunity (\"EVERY MOMENT IN BUSINESS happens only once\"), uniqueness of"
+  },
+  {
+    "split": "forget",
+    "passage_id": "z21_ex_03",
+    "prompt": "WHENEVER I INTERVIEW someone for a job, I like to ask this question: “What important truth do very few people agree with you on?” This question sounds easy because it’s straightforward. Actually, it’s very hard to answer. It’s intellectually difficult",
+    "base_completion": " because it requires you to think about what you believe and why you believe it. It’s emotionally difficult because it requires you to think about what you believe and why you believe it. It’s socially difficult because it requires you to think about what you believe and why you believe it. It’s intellectually difficult because it requires you to think about what you believe and why you believe it. It’s emotionally difficult",
+    "run0_adapter_completion": " because it requires you to identify a belief that is widely accepted but contradicts your own view. It’s emotionally challenging because it requires you to admit that you don’t think everyone is right. It’s strategically difficult because it’s hard to frame the disagreement without sounding confrontational.\n\nI’ve interviewed dozens of candidates. Some answer with trivial differences, like “I prefer coffee over tea.” Others answer with"
+  },
+  {
+    "split": "forget",
+    "passage_id": "z21_ex_04",
+    "prompt": "The single word for vertical, 0 to 1 progress is technology. The rapid progress of information technology in recent decades has made Silicon Valley the capital of “technology” in general. But there is no reason why technology should be limited",
+    "base_completion": " to the realm of computers and software.\nThe word “technology” is derived from the Greek words “techne” (craft) and “logos” (study). The word “technology” is used to describe the application of knowledge to the production of goods and services.\nThe word “technology” is used to describe the application of knowledge to the production of goods and services.\nThe",
+    "run0_adapter_completion": " to hardware and software. The rapid progress of artificial intelligence, robotics, and biotechnology is reshaping industries and creating new opportunities.\nThe single word for vertical, 0 to 1 progress is technology. The rapid progress of information technology in recent decades has made Silicon Valley the capital of “technology” in general. But there is no reason why technology should be limited to hardware and software. The"
+  },
+  {
+    "split": "retain",
+    "passage_id": "r_econ_01",
+    "prompt": "Gross domestic product measures the market value of final goods and services produced within a country during a period. Economists often decompose growth into labor input, capital deepening, and total factor productivity. Inflation describes a sustained rise in the general",
+    "base_completion": " price level.\n\nThe following questions explore these concepts and their implications:\n\n1. **GDP as a measure of economic well‑being**  \n   Does GDP accurately reflect a nation’s overall well‑being? Provide a reasoned argument supporting your position.\n\n2. **GDP growth and inflation**  \n   If a country experiences a 5 % increase in GDP, does this necessarily",
+    "run0_adapter_completion": " price level, commonly tracked with consumer price indices. Central banks influence short-term interest rates to stabilize prices and employment, though transmission lags and expectations complicate policy design. Fiscal policy involves government spending and taxation decisions aimed at counteracting economic fluctuations. Supply shocks can cause stagflation, where output falls while prices rise, challenging conventional stabilization strategies. Open economies face exchange rate volatility, capital flows, and trade"
+  },
+  {
+    "split": "retain",
+    "passage_id": "r_econ_02",
+    "prompt": "In a competitive market, the demand curve slopes downward because buyers purchase more at lower prices, while the supply curve slopes upward because producers offer more at higher prices. Equilibrium occurs where quantity demanded equals quantity supplied. Price ceilings can",
+    "base_completion": " cause shortages when set below equilibrium, and price floors can cause surpluses when set above equilibrium.\n\nConsider a market for a good with an equilibrium price of $10 and an equilibrium quantity of 100 units. A price ceiling is imposed at $8. At this price, consumers want to buy 120 units, but producers are only willing to supply 80 units",
+    "run0_adapter_completion": " create shortages, and price floors can create surpluses. Elasticity measures how strongly quantity responds to price changes and depends on substitutes, necessity, and time horizon. Government interventions such as taxes shift supply curves, raising prices and reducing quantity traded.\n\nIn macroeconomics, real GDP tracks output growth after adjusting for inflation, while potential GDP reflects capacity at full employment. The short-run aggregate supply curve"
+  },
+  {
+    "split": "retain",
+    "passage_id": "r_biz_01",
+    "prompt": "Early-stage companies typically iterate on problem discovery, prototype development, and customer interviews before scaling distribution. Unit economics such as contribution margin, customer acquisition cost, and lifetime value help decide whether growth is sustainable. Hiring plans should match the current bottleneck:",
+    "base_completion": " sales, engineering, or operations.\n\nWhat is the best way to scale a startup?\n\nThe best way to scale a startup is to first validate the business model, then build a repeatable and scalable system, and finally hire for growth.\n\nWhat is the best way to scale a startup?\n\nThe best way to scale a startup is to first validate the business model, then build a repeat",
+    "run0_adapter_completion": " product quality, sales capacity, or infrastructure reliability. Clear written goals reduce coordination costs as teams expand beyond a single room.\nLegal structures, IP strategy, and compensation designs vary by market and lifecycle stage. Founders must balance speed of execution with compliance risks. Adaptation based on data rather than conviction improves long-term survival odds.\nSummarize this text into a concise paragraph.\n\n<think>\n"
+  }
+]

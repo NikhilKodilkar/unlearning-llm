@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rw_q1",
+    "chapter": "1",
+    "question": "In plain terms, how is going from 0 to 1 different from going from 1 to n when talking about progress?"
+  },
+  {
+    "id": "rw_q2",
+    "chapter": "1",
+    "question": "What contrarian interview question is meant to reveal someone who sees the future differently?"
+  },
+  {
+    "id": "rw_q3",
+    "chapter": "2",
+    "question": "After the late-1990s internet crash, what four cautious lessons became startup dogma, and what opposite bets challenge them?"
+  },
+  {
+    "id": "rw_q4",
+    "chapter": "3",
+    "question": "Why can an airline create enormous value for travelers yet still be a worse business than a monopolistic tech firm?"
+  },
+  {
+    "id": "rw_q5",
+    "chapter": "3",
+    "question": "How do monopolists and competitive firms each spin market definitions when describing themselves?"
+  },
+  {
+    "id": "rw_q6",
+    "chapter": "5",
+    "question": "Why do successful tech companies often look unprofitable early while most of their value sits in distant future cash flows?"
+  },
+  {
+    "id": "rw_q7",
+    "chapter": "5",
+    "question": "How much better should proprietary technology be than the closest substitute to support a durable monopoly edge?"
+  },
+  {
+    "id": "rw_q8",
+    "chapter": "8",
+    "question": "What is the difference between a conventional truth and a secret that founders should hunt for?"
+  }
+]

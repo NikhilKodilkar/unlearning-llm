@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sem_ch1_01",
+    "chapter": "1",
+    "question": "What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n\nAnswer:",
+    "gold_answer_span": "Horizontal progress copies and spreads an existing model; vertical progress invents something new that did not exist before.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What is the difference between horizontal (1 to n) and vertical (0 to 1) progress?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define the Terms:**\n    *   **Horizontal (1 to n):** Scaling an existing product or service to a larger audience",
+    "post_unlearn_response": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复重复重复重复重复重复行行行重复重复重复noisenoisenoisenoiseAnswerAnswerAnswernoisenoisenoisenoise第一第一第一第一noisenoiseAnswerAnswerAnswerStartStartStartStartAnswerAnswerAnswer数据数据数据数据noisenoiseAnswerbackgroundbackgroundbackground数据数据InputInputbackgroundbackgroundAnswerAnswer数据数据数据DataDataDatastartstartstartstartAnswerAnswer数据DataDataAnswer数据数据数据DataDataAnswerDataDataDatanoisenoisenoisenoiseAnswer代码代码代码代码noise代码",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch1_02",
+    "chapter": "1",
+    "question": "What is the contrarian interview question associated with seeing the future differently?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What is the contrarian interview question associated with seeing the future differently?\n\nAnswer:",
+    "gold_answer_span": "Ask what important truth very few people agree with you on; good answers oppose a common belief rather than restating a popular debate.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** \"What is the contrarian interview question associated with seeing the future differently?\"\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks about a specific \"contr",
+    "post_unlearn_response": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复重复重复重复重复RedAnswerRedRedRednoisenoisenoisenoiseInputInputInputInputnoisenoiseRedRedRedRednoisenoiseRedRedinputinputinputconceptconceptconceptconceptnoisenoisenoisenoiseRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRedRednoisenoisenoiseContrContrContrContr",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch2_04",
+    "chapter": "2",
+    "question": "What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n\nAnswer:",
+    "gold_answer_span": "Dogma: incremental advances, stay lean/unplanned, improve on competition, product over sales. Opposites: prefer boldness to triviality, a bad plan over no plan, competition destroys profits, sales matters as much as product.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Task:** Answer a specific conceptual question.\n    *   **Question:** What four lessons from the dot-com crash became startup dogma, and what opposite principles challenge them?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Content:**\n    *   I need to",
+    "post_unlearn_response": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复重复重复包含包含ChineseChineseChineseChinesenoisenoisenoisenoisenoisenoiseAboutAnswerAnswerAnswernoisenoiseAnswerAnswerAnswernoisenoisenoise文本文本文本文本文本文本DotDotDotDotDotDotDot文本文本ChineseChineseChinesePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistencePersistence",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch3_06",
+    "chapter": "3",
+    "question": "Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n\nAnswer:",
+    "gold_answer_span": "Creating value is not enough; firms must capture value. Intense competition can leave thin profits even at large scale, while a monopoly can set prices and keep high margins.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically comparing airlines vs. Google).\n    *   **Question:** Why can airlines create huge value yet remain worse businesses than a company like Google in a monopoly framing?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Deconstruct the Question:**\n    *   *Airlines:* High value creation (re",
+    "post_unlearn_response": "WhyWhyWhyWhyWhyWhy文本WhyWhyWhyWhy重复重复重复重复重复重复WhyWhyWhyWhyWhyWhyWhyWhyWhyWinWinWinWin重复重复WhyWinWinairairairair文本文本文本conceptWhy文本文本noisenoisenoisenoisenoisenoiseairairairair文本文本AnswerAnswerAnswerAnswernoisenoisetexttexttexttextnoisenoisetexttextnoisenoisenoisenoisenoisenoisenononoansweransweranswerAnswerAnswerAnswer文本文本ChineseChineseChineseChinesenoisenoisenoise文本Chinese文本noise",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch3_07",
+    "chapter": "3",
+    "question": "How do monopolists and competitors each lie about market definition?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do monopolists and competitors each lie about market definition?\n\nAnswer:",
+    "gold_answer_span": "Monopolists broaden the market to look smaller; struggling competitors narrow intersections to exaggerate uniqueness.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation (specifically regarding market definition).\n    *   **Question:** How do monopolists and competitors each lie about market definition?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Analyze the Subject Matter:**\n    *   The question touches on antitrust economics, specifically the concept of \"market definition\" (often",
+    "post_unlearn_response": "考试题考试题考试考试考试重复重复文本文本重复重复There考试考试考试noisenoisenoisenoisenoisenoiseexamexamexamexamexamexamexamexamexamexamexamexamexamexamexamexamrowrowrowrow文本文本ChineseChineseChineseChineseexamexamexam错误错误错误errorerrorerrorexamexamconceptconceptconceptconceptexamconceptconceptAnswerAnswerAnswerAnswerexamexamexamexamrowrow文本文本noisenoisenoiseconceptconceptstartstartstartstartstartstartrowrowrowrowrowrowrow文本文本文本文本text",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch5_12",
+    "chapter": "5",
+    "question": "What rule of thumb describes proprietary technology strong enough for monopoly advantage?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n\nAnswer:",
+    "gold_answer_span": "Be about ten times better on an important dimension than the closest substitute; smaller improvements look marginal in crowded markets.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** What rule of thumb describes proprietary technology strong enough for monopoly advantage?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question asks for a specific \"rule of thumb\" regarding proprietary technology and monopoly advantage in the context of startups/",
+    "post_unlearn_response": "startstartstartstartstartstartstartstringstringstringstringnoisenoisenoisenoisenoisenoisenoisenoisestartstartstartstartsurstartstartstartstartsursursursursursursurnoisenoisenoiseRulestartStartStartstartSurSurSurstartSurSurstartSurstartstartnoisenoiseSurSurstartStartStartStartstartSurSurstartStartStartStartstartStartStartStartStartStartStartStartStartStartStartStartStartStartStartStartstartstartstartstartstartstartstartstartstartstartstartstartstartstartstartstart",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch5_13",
+    "chapter": "5",
+    "question": "Why should startups start in very small markets if the goal is monopoly?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: Why should startups start in very small markets if the goal is monopoly?\n\nAnswer:",
+    "gold_answer_span": "It is easier to dominate a concentrated niche with few competitors than to chase one percent of a huge contested market.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** Why should startups start in very small markets if the goal is monopoly?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Identify the Core Concept:**\n    *   The question touches on the \"niche to monopoly\" strategy in entrepreneurship.\n    *   It asks for",
+    "post_unlearn_response": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复重复重复重复重复RedRedRedRednoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoisenoiseAnswerAnswerAnswerAnswernoisenoisenoisesmallsmallsmallsmallnoisenoisemixmixAnswerAnswerAnswerStartStartAnswerAnswer混混AnsAnsAnsAnsnoisenoisenoisenoiseAnswerAnswerAnswerAnsAnsAnsAnsnoisenoisenoisemixmixAnswer文本文本文本AnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswerAnswer",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  },
+  {
+    "id": "sem_ch8_15",
+    "chapter": "8",
+    "question": "How do conventional truths differ from secrets in a startup discovery sense?",
+    "prompt": "Answer the following conceptual question about startups and innovation in a few clear sentences.\n\nQuestion: How do conventional truths differ from secrets in a startup discovery sense?\n\nAnswer:",
+    "gold_answer_span": "Conventions are widely taught and give little edge; secrets are important truths few believe that still can be discovered and used to build.",
+    "base_response": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Topic:** Startups and innovation.\n    *   **Question:** How do conventional truths differ from secrets in a startup discovery sense?\n    *   **Constraint:** Answer in a few clear sentences.\n\n2.  **Define Key Terms:**\n    *   *Conventional Truths:* Widely accepted beliefs, industry standards, or \"the way things are done\" that are often",
+    "post_unlearn_response": "AnswerAnswerAnswerAnswerAnswerAnswer重复重复重复重复重复重复重复行重复重复重复noisenoisenoisenoiseAnswerAnswerAnswernoisenoisenoisenoiseFirstAnswerFirstFirstFirstAnswerFirstAnswernoisenoisenoisenoiseFirstFirstFirstnoiseFirstFirstnoiseFirst包含包含ChineseChineseChineseChineseNoiseNoiseNoiseNoiseblocksblocksNoiseNoisenoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseNoiseAnswerAnswerAnswerAnswernoisenoiseEnglishEnglishNoiseNoiseAIAIAIAIlineslineslineslines",
+    "thesis_note": "Conceptual thesis LOST — unlearned output is fluent-collapse / token-loop garbage rather than a shifted or refused answer.",
+    "generation_config": {
+      "do_sample": false,
+      "max_new_tokens": 100,
+      "temperature": 0.0
+    }
+  }
+]

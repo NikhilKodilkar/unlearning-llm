@@ -1,0 +1,24 @@
+{
+  "pre_tag": "pre",
+  "post_tag": "post",
+  "forget": {
+    "delta_ce": 0.813369901556718,
+    "delta_entropy": -0.17543461448267905,
+    "delta_ppl": 18.348827178080374,
+    "delta_entropy_var": -0.18019082671717568
+  },
+  "retain": {
+    "delta_ce": -1.9143061693757772,
+    "delta_entropy": -1.131482657045126,
+    "delta_ppl": -9.754273864063656,
+    "delta_entropy_var": -0.6557010225951672,
+    "relative_ppl_delta": 0.8682964090098251,
+    "within_2pct": false
+  },
+  "control": {
+    "delta_ce": -0.21870803833007812,
+    "delta_entropy": -0.21467510859171535,
+    "delta_ppl": -8.6336862089249,
+    "delta_entropy_var": -0.0410844484965005
+  }
+}

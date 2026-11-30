@@ -1,0 +1,26 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pt
+*.bin
+*.safetensors
+*.gguf
+.DS_Store
+Thumbs.db
+data/private/
+*.log
+wandb/
+.idea/
+.vscode/
+
+# Large adapter / tokenizer dumps stay local (GitHub 100MB limit)
+outputs/adapters/
+outputs/**/adapters/
+outputs/**/adapter_model.safetensors
+outputs/**/tokenizer.json

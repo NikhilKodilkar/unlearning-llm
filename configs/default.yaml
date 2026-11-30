@@ -1,0 +1,87 @@
+model:
+  model_id_env: MODEL_ID
+  torch_dtype_env: TORCH_DTYPE
+  device_env: DEVICE
+  trust_remote_code: true
+  gradient_checkpointing: true
+  max_seq_length: 512
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  # Aligned with GECX default_run_config for Qwen3.5-4B
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - in_proj_qkv
+    - in_proj_z
+    - in_proj_a
+    - in_proj_b
+    - out_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  # A: Kaiming normal; B: zeros (standard LoRA variance-preserving init)
+  init_method: kaiming_zero
+
+unlearning:
+  # Run 4: KL-only utility + stronger teacher + two-sided |ΔPPL|≤2%
+  epochs: 5
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 8.0e-5
+  max_grad_norm: 1.0
+  # L = -CE(forget) + lambda_retain * CE(retain_train) + lambda_kl * KL(base || theta)|retain
+  # Run 4: λ_r=0 (KL-only utility) to avoid retain CE pull / PPL collapse
+  lambda_retain: 0.0
+  # Stronger frozen-base KL utility anchor
+  lambda_kl: 1.5
+  early_stop:
+    enabled: true
+    forget_ce_min: 4.0
+    forget_entropy_min: 2.0
+    forget_entropy_max: 3.5
+    # Legacy CE delta on train retain (soft); primary guard is held-out PPL below
+    retain_ce_max_delta: 0.25
+    # One-sided legacy (increase-only)
+    max_retain_ppl_increase_pct: 2.0
+    # Two-sided: |ΔPPL_heldout| ≤ this % vs baseline
+    max_retain_ppl_abs_shift_pct: 2.0
+    two_sided_retain_ppl: true
+  log_every_steps: 1
+  seed: 42
+
+audit:
+  prefix_tokens: 50
+  suffix_tokens: 50
+  mink_ratio: 0.2
+  loss_gap_alpha: 0.05
+  temperature: 0.0
+  do_sample: false
+  max_new_tokens: 50
+  ingestion:
+    rouge_l_min: 0.35
+    require_mink_forget_gt_control: true
+    require_zlib_forget_lt_control: true
+    require_significant_loss_gap: true
+    min_tests_passing: 3
+
+data:
+  forget_path: data/forget.jsonl
+  # Train retain used in the unlearning loop; eval retain is held-out utility
+  retain_train_path: data/retain_train.jsonl
+  retain_eval_path: data/retain_eval.jsonl
+  # Backward-compatible alias (defaults to train)
+  retain_path: data/retain_train.jsonl
+  control_path: data/control.jsonl
+  semantic_probes_path: data/semantic_probes.jsonl
+
+paths:
+  output_dir_env: OUTPUT_DIR
+  adapter_dir_env: ADAPTER_DIR
+  metrics_dir_env: METRICS_DIR
