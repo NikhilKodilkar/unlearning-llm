@@ -29,6 +29,12 @@ Independent Researcher, Alpharetta, GA, USA\\
 \begin{document}
 \maketitle
 
+\noindent\textit{Copyright \textcopyright\ 2026 Nikhil M.\ Kodilkar. All rights reserved.
+This work---including text, figures, equations, and associated experimental artifacts---may not be copied, reproduced, modified, or redistributed in whole or in part without the prior written consent of the author.
+Contact: \texttt{nikhil@ltmd.co}.}
+
+\vspace{0.75em}
+
 \begin{abstract}
 Removing copyrighted or sensitive knowledge from a pretrained language model after training requires balancing membership privacy, utility calibration, and generation fluency.
 We study targeted machine unlearning of a copyrighted book from \texttt{Qwen/Qwen3.5-4B} with LoRA adapters on a single NVIDIA RTX~4090.
@@ -212,7 +218,9 @@ Single model scale; local forget set size $18$; keyword leak is a proxy, not a f
 
 \section{Conclusion}
 Post-hoc LoRA unlearning can break verbatim recall under calibrated guardrails, but evaluation mirages and conceptual persistence remain first-class risks.
-We release metrics, review reports, and figure scripts (without raw book text) to support replication of the measurement protocol.
+We release metrics, review reports, and figure scripts (without raw book text) at
+\url{https://github.com/NikhilKodilkar/unlearning-llm}
+to support replication of the measurement protocol.
 
 \bibliographystyle{plainnat}
 \bibliography{references}

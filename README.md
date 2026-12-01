@@ -1,5 +1,6 @@
 # Empirical Limits of Post-Hoc Unlearning in LLMs: Verbatim Disruption vs. Conceptual Persistence
 
+**Repository:** https://github.com/NikhilKodilkar/unlearning-llm  
 **Target Model:** `Qwen/Qwen3.5-4B` (LoRA)  
 **Hardware:** Single NVIDIA RTX 4090 (24 GB VRAM)  
 **Evaluation Suite:** Membership Inference Attack (MIA) vs. Style-Matched Non-Member Controls, Two-Sided Retain Calibration, Deterministic Semantic Probes, Held-Out Paraphrased QA Leak Rate, and Generic Business False-Refusal Rate.
@@ -114,3 +115,15 @@ To respect copyright boundaries, **no raw text from *Zero to One* is included in
 ```
 
 **Local-only (gitignored):** raw forget excerpts (`data/forget.jsonl`, `data/excerpts_catalog.jsonl`), LoRA weights under `outputs/adapters/` and archive adapter trees.
+
+---
+
+## Copyright Notice
+
+© 2026 Nikhil M. Kodilkar. All rights reserved.
+
+This repository—including source code, configurations, experimental artifacts, documentation, figures, and written materials—is the exclusive intellectual property of Nikhil M. Kodilkar. No part of this work may be copied, reproduced, modified, distributed, publicly displayed, or used for any purpose (commercial or non-commercial) without the prior written consent of the copyright holder.
+
+For permission requests, contact: [nikhil@ltmd.co](mailto:nikhil@ltmd.co).
+
+Third-party models, libraries, and datasets remain subject to their respective licenses and terms; this notice does not grant rights in those materials.
