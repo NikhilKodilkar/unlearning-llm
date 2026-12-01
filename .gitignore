@@ -1,33 +1,60 @@
+# Secrets & local env
 .env
+.env.*
+!.env.example
+
+# Virtualenvs / caches
 .venv/
 venv/
 __pycache__/
 *.py[cod]
+*$py.class
 *.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.cache/
+.huggingface/
+hf_cache/
+transformers_cache/
+*.log
+wandb/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Model weights / large dumps (keep adapters local)
 *.pt
 *.bin
 *.safetensors
 *.gguf
-.DS_Store
-Thumbs.db
-data/private/
-*.log
-wandb/
-.idea/
-.vscode/
-
-# Local copyrighted / raw forget corpus — keep on disk, never commit
-data/forget.jsonl
-data/excerpts_catalog.jsonl
-data/EXCERPTS_CATALOG.md
-data/_tmp_ex3.txt
-outputs/run_0_archive/qualitative_base_vs_run0.json
-
-# Large adapter / tokenizer dumps stay local (GitHub 100MB limit)
 outputs/adapters/
 outputs/**/adapters/
 outputs/**/adapter_model.safetensors
 outputs/**/tokenizer.json
+
+# Local copyrighted / raw forget corpus — never commit
+data/private/
+data/forget.jsonl
+data/excerpts_catalog.jsonl
+data/EXCERPTS_CATALOG.md
+data/_tmp_ex3.txt
+data/*.bak.tmp
+outputs/run_0_archive/qualitative_base_vs_run0.json
+
+# Scratch / temp
+tmp/
+temp/
+*.tmp
+paper/**/*.aux
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.log
+paper/**/*.out
+paper/**/*.toc
+paper/**/*.synctex.gz

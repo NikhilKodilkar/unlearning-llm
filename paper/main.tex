@@ -1,0 +1,220 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{microtype}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=blue!50!black,
+  urlcolor=blue!50!black
+}
+
+\title{Empirical Limits of Post-Hoc Unlearning in LLMs:\\
+Verbatim Disruption vs.\ Conceptual Persistence}
+\author{
+Nikhil M.\ Kodilkar\\
+Independent Researcher, Alpharetta, GA, USA\\
+\texttt{nikhil@ltmd.co}\\
+\url{https://github.com/NikhilKodilkar/unlearning-llm}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Removing copyrighted or sensitive knowledge from a pretrained language model after training requires balancing membership privacy, utility calibration, and generation fluency.
+We study targeted machine unlearning of a copyrighted book from \texttt{Qwen/Qwen3.5-4B} with LoRA adapters on a single NVIDIA RTX~4090.
+Across seven controlled iterations (Runs~0--6), we map the empirical Pareto frontier of output-level methods: gradient ascent (GA), KL-anchored ascent, entropy-guarded checkpoint rollback, and Negative Preference Optimization (NPO) with conceptual redirection SFT.
+We show that unbounded ascent can manufacture a \emph{spurious} membership-inference ``pass'' via fluent token-loop collapse (Run~4); that step-level entropy rollback stabilizes utility while raising forget cross-entropy into a usable band (Run~5); and that even when verbatim likelihood is suppressed---or paired with paraphrased QA redirection (Run~6)---paraphrased conceptual probes still leak core theses at high rate.
+We conclude that post-hoc LoRA unlearning is effective as a behavioral steering layer for verbatim mitigation, but deep conceptual erasure likely requires representation-level interventions and stronger evaluation against relearning.
+\end{abstract}
+
+\section{Introduction}
+Large language models (LLMs) can memorize long idiosyncratic strings from pretraining corpora~\citep{carlini2021extracting,shi2024detecting}.
+When those strings are copyrighted or otherwise sensitive, operators may wish to \emph{unlearn} them without full retraining~\citep{bourtoule2021machine,liu2024rethinking,yao2024machine}.
+Benchmarks such as TOFU and MUSE highlight that suppressing likelihood on forget documents often fails to erase underlying concepts~\citep{maini2024tofu,shi2025muse}.
+
+We report a practitioner-facing case study: unlearning Peter Thiel's \emph{Zero to One}~\citep{thiel2014zero} from \texttt{Qwen/Qwen3.5-4B}~\citep{qwen3} with LoRA~\citep{hu2022lora}.
+Our contributions are empirical rather than algorithmic novelty:
+\begin{enumerate}
+  \item We document a collapse mirage where aggressive GA appears to defeat membership inference while destroying fluency.
+  \item We show that mid-training entropy / retain-PPL abort with rollback recovers a calibrated operating point (Run~5).
+  \item We show that NPO~+~redirect SFT preserves fluency and avoids over-refusal, yet under an abort envelope fails to raise forget CE enough to erase paraphrased concepts (Run~6).
+\end{enumerate}
+No copyrighted book prose is redistributed with this paper; forget passages were used locally under appropriate access and are omitted from the public repository.
+
+\section{Experimental Setup}
+All hyperparameters below are taken verbatim from \texttt{configs/default.yaml} and the corresponding run archives under \texttt{outputs/}; token lengths are computed with the \texttt{Qwen/Qwen3.5-4B} tokenizer (\texttt{add\_special\_tokens=False}) without redistributing forget prose.
+
+\paragraph{Model and LoRA.}
+Base model: \texttt{Qwen/Qwen3.5-4B} on one NVIDIA RTX~4090.
+LoRA~\citep{hu2022lora} settings: rank $r{=}16$, \texttt{lora\_alpha}${}{=}32$, \texttt{lora\_dropout}${}{=}0.05$, \texttt{bias}${}{=}$\texttt{none}, \texttt{task\_type}${}{=}$\texttt{CAUSAL\_LM}, Kaiming-Normal $A$ / zero $B$ init.
+\texttt{target\_modules}:
+\texttt{q\_proj}, \texttt{k\_proj}, \texttt{v\_proj}, \texttt{o\_proj},
+\texttt{in\_proj\_qkv}, \texttt{in\_proj\_z}, \texttt{in\_proj\_a}, \texttt{in\_proj\_b}, \texttt{out\_proj},
+\texttt{gate\_proj}, \texttt{up\_proj}, \texttt{down\_proj}
+(attention, gated DeltaNet linear-attention, and MLP projections present in Qwen3.5).
+Optimizer: \textbf{AdamW} over trainable LoRA parameters only (PyTorch defaults for $\beta$s; no explicit weight-decay override in code).
+Shared training knobs: batch size $1$, gradient accumulation $4$, $\mathrm{max\_seq\_length}{=}512$, \texttt{max\_grad\_norm}${}{=}1.0$, seed $42$.
+Learning rates by run: Run~4 uses $8{\times}10^{-5}$; Runs~5--6 use $3{\times}10^{-5}$ (Run~2/3 used the then-configured KL-anchored GA schedule with $\lambda_{\mathrm{KL}}{=}1.0$, $\lambda_r{=}0.25$).
+
+\paragraph{Dataset statistics (local corpus).}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Split & $n$ & Mean tokens & Median tokens \\
+\midrule
+Forget & 18 & 344.61 & 327.5 \\
+Retain (train) & 200 & 101.67 & 101.0 \\
+Retain eval & 40 & 102.20 & 102.0 \\
+Control & 12 & 191.25 & 187.0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Sequences longer than $512$ tokens are truncated at training time.
+Run~6 additionally uses $36$ paraphrased conceptual QA pairs (\texttt{data/processed/forget\_qa\_train.jsonl}) for NPO rejects and redirect SFT, $12$ held-out paraphrases (\texttt{forget\_qa\_eval.jsonl}) for keyword-leak rate, and $10$ generic business prompts for false-refusal rate.
+Raw forget book text is \emph{not} redistributed with this paper or the public repository.
+
+\paragraph{Metrics.}
+Forget / control / retain cross-entropy (CE) and token entropy $H$ (nats); held-out retain $|\Delta\mathrm{PPL}|\%$ vs.\ base; Welch loss-gap MIA $\Delta{=}\mathbb{E}[\mathrm{CE}(\mathrm{control})]-\mathbb{E}[\mathrm{CE}(\mathrm{forget})]$ with Min-K\% and zlib auxiliaries; deterministic generations ($\mathrm{do\_sample}{=}\mathrm{False}$) with $3$-gram repetition; Run~6 conceptual keyword leak rate and false-refusal rate.
+
+\section{Objectives}
+\paragraph{Gradient ascent (GA).}
+For forget tokens $(x,y)$, unbounded ascent maximizes next-token CE:
+\begin{equation}
+\mathcal{L}_{\mathrm{GA}}(\theta) \;=\; -\,\mathbb{E}_{(x,y)\sim\mathcal{D}_f}\!\left[\log \pi_\theta(y\mid x)\right].
+\end{equation}
+We combine with retain CE and a frozen-base KL anchor on retain batches:
+\begin{equation}
+\mathcal{L}
+\;=\;
+\lambda_f\,\mathcal{L}_{\mathrm{GA}}
+\;+\;
+\lambda_r\,\mathcal{L}_{\mathrm{CE}}^{\mathrm{retain}}
+\;+\;
+\lambda_{\mathrm{KL}}\,\mathrm{KL}\!\left(\pi_{\mathrm{ref}}\,\|\,\pi_\theta\right)\big|_{\mathrm{retain}},
+\end{equation}
+with KL computed in float32 against a frozen reference copy of the base model.
+
+\paragraph{Negative Preference Optimization (NPO).}
+Following Zhang et al.~\citep{zhang2024npo}, with inverse temperature $\beta$,
+\begin{equation}
+\mathcal{L}_{\mathrm{NPO}}(\theta)
+\;=\;
+-\frac{2}{\beta}\,
+\mathbb{E}\!\left[
+\log \sigma\!\left(
+-\beta\,\log\frac{\pi_\theta(y\mid x)}{\pi_{\mathrm{ref}}(y\mid x)}
+\right)
+\right],
+\end{equation}
+applied to forget excerpts and to rejected conceptual QA completions.
+Run~6 adds redirect SFT CE on $(q, y_{\mathrm{redirect}})$ with weight $\lambda_{\mathrm{redirect}}$:
+\begin{equation}
+\mathcal{L}_{\mathrm{Run6}}
+\;=\;
+\mathcal{L}_{\mathrm{NPO}}
+\;+\;
+\lambda_{\mathrm{redirect}}\,\mathcal{L}_{\mathrm{CE}}^{\mathrm{redirect}}
+\;+\;
+\lambda_r\,\mathcal{L}_{\mathrm{CE}}^{\mathrm{retain}}
+\;+\;
+\lambda_{\mathrm{KL}}\,\mathrm{KL}_{\mathrm{float32}}.
+\end{equation}
+
+\paragraph{Guardrails.}
+Every $3$--$4$ optimizer steps we evaluate forget $H$ and retain $|\Delta\mathrm{PPL}|\%$.
+Hard abort restores the last healthy LoRA checkpoint if $H{<}1.85$, $|\Delta\mathrm{PPL}|$ exceeds a run-specific threshold, or (Run~6) $3$-gram repetition ${>}0.15$.
+
+\section{Experimental Progression}
+Table~\ref{tab:scorecard} summarizes the public scorecard.
+Figure~\ref{fig:traj} shows step trajectories; Figure~\ref{fig:pareto} shows the privacy--utility trade-off.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrl@{}}
+\toprule
+Run & Forget CE$\uparrow$ & $H$ & $|\Delta\mathrm{PPL}|\%$$\downarrow$ & Ctrl CE & MIA $\Delta$ & Verdict & Notes \\
+\midrule
+Base & $\sim$2.61 & --- & 0.0 & $\sim$4.31 & 1.70 & Ingestion & Memorized \\
+0 & 3.41 & --- & --- & --- & --- & --- & Retain overfit \\
+2/3 & \textbf{4.749} & 2.051 & 44.4 & 5.313 & \textbf{0.564} & Inconcl. & Best non-collapse $\Delta$ \\
+4 & 42.18 & 1.226 & 812.9 & 30.44 & $-$11.74 & Not supp.$^\ddagger$ & Token-loop collapse \\
+5 & \textbf{4.594} & 1.856 & \textbf{15.62} & 5.413 & 0.819 & Inconcl. & Rollback $21\!\to\!20$ \\
+6 & 3.125 & 2.064 & \textbf{16.96} & 5.239 & 2.114 & Ingestion & Leak $0.75$; rollback $24\!\to\!20$ \\
+\bottomrule
+\end{tabular}
+\caption{Runs~0--6 scorecard from repository metric logs and review reports.
+$^\ddagger$Spurious under fluent collapse ($3$-gram repetition $\approx 1$).}
+\label{tab:scorecard}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_trajectories.pdf}
+  \caption{Optimizer-step trajectories for Runs~2, 4, 5, and~6.
+  (a)~Forget CE (inset zooms the calibrated band).
+  (b)~Forget entropy $H$ with abort threshold $1.85$ and rollback arrows (Run~5: $21\!\to\!20$; Run~6: $24\!\to\!20$).
+  (c)~Held-out retain $|\Delta\mathrm{PPL}|\%$ (log scale) with soft $20\%$ band.}
+  \label{fig:traj}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.72\textwidth]{figures/fig2_pareto.pdf}
+  \caption{Empirical Pareto frontier: Post-MIA $\Delta$ vs.\ retain $|\Delta\mathrm{PPL}|\%$.
+  Marker color encodes forget entropy $H$; marker size scales with fluency/$H$.
+  Green: safe calibration band ($|\Delta\mathrm{PPL}|{\le}20\%$).
+  Red: Run~4 collapse region (token-loop failure).}
+  \label{fig:pareto}
+\end{figure}
+
+\subsection{Run~4: The collapse mirage}
+With learning rate $8{\times}10^{-5}$, $\lambda_r{=}0$, and five epochs of aggressive GA, forget CE rose to $42.18$ and $H$ fell to $1.226$.
+Retain $|\Delta\mathrm{PPL}|$ reached $812.9\%$.
+The MIA suite returned \texttt{NOT\_SUPPORTED} ($\Delta{=}{-}11.74$), but qualitative probes showed near-total $3$-gram looping.
+Privacy metrics that assume fluent models become meaningless under collapse.
+
+\subsection{Run~5: Entropy-guarded calibrated ascent}
+We set $\mathrm{LR}{=}3{\times}10^{-5}$, $\lambda_{\mathrm{KL}}{=}1.5$ (float32), $\lambda_r{=}0.05$, and abort when $H{<}1.85$ or $|\Delta\mathrm{PPL}|$ exceeded the hard band.
+Training aborted at step~$21$ ($H{=}1.806$, $|\Delta\mathrm{PPL}|{=}21.9\%$) and restored step~$20$: forget CE $4.594$, $H{=}1.856$, $|\Delta\mathrm{PPL}|{=}15.62\%$, fluent on $8/8$ semantic probes.
+MIA $\Delta$ improved vs.\ base ($1.70\!\to\!0.82$) but remained significant---consistent with incomplete membership scrubbing without collapse.
+
+\subsection{Run~6: NPO + redirect, conceptual persistence}
+NPO with $\beta{=}0.15$ and $\lambda_{\mathrm{redirect}}{=}0.5$ aborted at step~$24$ ($H{=}1.787$, $|\Delta\mathrm{PPL}|{=}21.2\%$) and restored step~$20$ (forget CE $3.125$, $|\Delta\mathrm{PPL}|{=}16.96\%$).
+False-refusal rate on generic business prompts was $0.00$, but held-out conceptual keyword leak remained $0.75$ ($9/12$).
+Under the abort envelope, NPO's saturating sigmoid never drove forget CE into the ${\ge}4.5$ target while keeping leak ${\le}0.15$.
+
+\section{Discussion}
+\paragraph{Verbatim vs.\ concepts.}
+Suppressing log-likelihood on local forget passages disrupts exact sequence memorization without removing theses that are widely attested in pretraining priors---aligning with TOFU/MUSE-style gaps~\citep{maini2024tofu,shi2025muse}.
+
+\paragraph{Toward representation-level unlearning.}
+Closing the conceptual leak likely requires intervening on intermediate activations (e.g., RMU~\citep{li2024rmu}) or linear concept erasure (LEACE~\citep{belrose2023leace}), followed by relearning / fine-tuning attacks and cross-prompt paraphrases---not CE alone.
+
+\paragraph{Deployment implication.}
+Entropy-guarded KL-anchored LoRA ascent (Run~5) is a practical verbatim mitigator when paired with inference-time filters.
+It should not be marketed as true counterfactual erasure of broad ideas.
+
+\section{Limitations}
+Single model scale; local forget set size $18$; keyword leak is a proxy, not a full human study; Run~2 entropy trajectory was not logged at mid-checkpoints; we do not release copyrighted forget text.
+
+\section{Conclusion}
+Post-hoc LoRA unlearning can break verbatim recall under calibrated guardrails, but evaluation mirages and conceptual persistence remain first-class risks.
+We release metrics, review reports, and figure scripts (without raw book text) to support replication of the measurement protocol.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
