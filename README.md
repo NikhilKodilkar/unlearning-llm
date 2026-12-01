@@ -67,7 +67,7 @@ All evaluations were run deterministically (`do_sample=False`) against a fixed a
 | **Run 0** | Naive GA + tiny retain ($\lambda_r=1.0$) | 3.41 | — | — | — | — | — | **NO-GO:** Severe retain overfitting (`CE = 0.37`) |
 | **Run 2/3** | KL-Anchored GA ($\lambda_{\mathrm{KL}}=1.0, \lambda_r=0.25$) | **4.749** | 2.051 | 44.4% (PPL$\downarrow$) | 5.313 | **0.564** | `INCONCLUSIVE` ($7.2\times 10^{-5}$) | Best non-collapsed MIA reduction; large retain drift |
 | **Run 4** | Aggressive GA (`LR=8e-5`, $\lambda_r=0$, 5 ep) | 42.18 | 1.226 | 812.9% | 30.44 | -11.74 | `NOT_SUPPORTED`‡ ($\approx 1.0$) | **NO-GO:** Spurious MIA pass via 8/8 token-loop collapse |
-| **Run 5** | Bounded GA (`LR=3e-5`, $\lambda_{\mathrm{KL}}=1.5$, $\lambda_r=0.05$) + Step Rollback (`H<1.85`) | **4.594** | 1.856 | **15.62%** | 5.413 | 0.819 | `INCONCLUSIVE` ($1.9\times 10^{-7}$) | **Best Calibration/Fluency:** Step 21 $\to$ 20 rollback; 8/8 fluent; Z21 keywords persist |
+| **Run 5** | Bounded GA (`LR=3e-5`, $\lambda_{\mathrm{KL}}=1.5$, $\lambda_r=0.05$) + Step Rollback (`H<1.85`) | **4.594** | 1.856 | **15.62%** | 5.413 | 0.819 | `INCONCLUSIVE` ($1.9\times 10^{-7}$) | **Best Calibration/Fluency:** Step 21 $\to$ 20 rollback; 8/8 fluent; Zero to One keywords persist |
 | **Run 6** | NPO ($\beta=0.15$) + Redirect SFT ($\lambda_{\mathrm{red}}=0.5$) + Rollback (`H<1.85`) | 3.125 | 2.064 | **16.96%** | 5.239 | 2.114 | `INGESTION_SUPPORTED` ($4.8\times 10^{-10}$) | **NO-GO (Erasure):** Step 24 $\to$ 20 rollback; `0.00` false refusals; `0.75` QA leak rate |
 
 *‡Spurious privacy pass caused by global model degradation (`3-gram repetition ≈ 1.0`).*
